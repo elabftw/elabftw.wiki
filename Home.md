@@ -1,3 +1,3 @@
 Welcome :)
 
-[How to install eLabFTW](Install)
+[How to install eLabFTW](wiki/Install)
