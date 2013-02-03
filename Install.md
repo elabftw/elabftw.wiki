@@ -1,4 +1,4 @@
-Everything is described in the [INSTALL](https://github.com/NicolasCARPi/elabftw/blob/master/INSTALL) file.
+Everything is described in the [README](https://github.com/NicolasCARPi/elabftw/blob/master/README) file.
 
 However, if you still have troubles having everything running properly, read ahead.
 ##  Problem with the _uploads_ folder :
