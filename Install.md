@@ -17,6 +17,19 @@ Then visit again the _install/_ folder.
 
 You need to copy the file admin/config-example.ini to admin/config.ini and edit it.
 
+## I can't export my (numerous) experiments in zip, I get an error 500.
+
+This is because the script might take too long to execute and php is cutting it.
+To solve this, edit the file /etc/php5/apache2/php.ini and increase the value of max_execution_time and max_input_time.
+Then restart your server :
+`$ sudo service apache2 restart`
+
+## I don't see any thumbnails on the uploaded images
+
+That's because the gd extension of php isn't activated (deactivated by default on ArchLinux server)
+You need to uncomment ;extension=gd.so in /etc/php.ini f and install the package php-gd.
+
+
 
 
 
