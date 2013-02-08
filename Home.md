@@ -6,7 +6,9 @@ The main website is here http://www.elabftw.net.
 
 [Install on Mac OS](wiki/installmac)
 
-[Install on Windows](wiki/Windowsinstall)
+[Install on Windows](wiki/installwin)
+
+[Install on Unix](wiki/installnix)
 
 [Troubleshooting problems](wiki/Troubleshooting)
 
