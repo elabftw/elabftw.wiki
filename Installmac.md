@@ -12,8 +12,7 @@ We need git to get the files and keep the installation updated. You have several
 * Start it.
 
 # PHP Part
-Open your terminal (Applications > Utilities > Terminal)
-And enter these commands :
+Open your terminal (Applications > Utilities > Terminal) and enter these commands (without the '$'):
 ~~~ sh
 $ cd /Applications/MAMP/htdocs
 $ git clone https://github.com/NicolasCARPi/elabftw.git
