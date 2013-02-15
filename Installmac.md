@@ -19,7 +19,6 @@ If you get a «Command not found», install [git](http://git-scm.com/).
 With MAMP comes phpmyadmin. We will use this interface to do this part easily.
 
 * Go to http://localhost:8080/MAMP and click on the PhpMyAdmin tab.
-* Login with root/root
 * Click on the `privileges` tab
 * Click «Add a new user»
 * Do like shown here :
