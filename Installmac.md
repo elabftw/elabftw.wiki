@@ -8,8 +8,8 @@ We need git to get the files and keep the installation updated. You have several
 * _via_ [Homebrew](https://www.google.fr/search?q=homebrew+install+git)
 
 # MAMP install
-Download and install [MAMP](http://www.mamp.info/en/index.html).
-Start the MAMP Apache + Mysql servers.
+*Download and install [MAMP](http://www.mamp.info/en/index.html).
+*Start it.
 
 # PHP Part
 Open your terminal (Applications > Utilities > Terminal)
