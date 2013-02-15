@@ -22,5 +22,25 @@ With MAMP comes phpmyadmin. We will use this interface to do this part easily.
 * Login with root/root
 * Click on the `privileges` tab
 * Click «Add a new user»
+* Do like shown here :
 
-Store it somewhere, you will need it a second time.
+![create user](http://i.imgur.com/DHWHN1N.png)
+
+![create db](http://i.imgur.com/U4ydnCB.png)
+
+Store this password somewhere, you will need it a second time (db_password in `admin/config.ini`).
+* Click Go
+* On the menu on the left, select the newly created database `elabftw`
+* Click the Import tab
+* Select the file /Applications/MAMP/htdocs/elabftw/install/elabftw.sql
+* Click Go
+
+That's it for the SQL part \o/
+
+# Configuration
+* Open the folder /Applications/MAMP/htdocs/elabftw/admin
+* Copy the file `config.ini-EXAMPLE` and rename it `config.ini`
+* Open it in your favorite text editor and edit it.
+* Browse to : http://localhost:8080/elabftw/install and follow onscreen instructions.
+
+ENJOY ! and thanks for choosing eLabFTW, please [give me feedback](https://github.com/NicolasCARPi/elabftw/issues/new).
