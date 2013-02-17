@@ -27,7 +27,7 @@ git clone https://github.com/NicolasCARPi/elabftw.git
 # SQL Part
 With XAMPP comes phpmyadmin. We will use this interface to do this part easily.
 
-* Go to http://localhost/phpmyadmin
+* Go to [http://localhost/phpmyadmin](http://localhost/phpmyadmin)
 * Click on the `privileges` tab
 * Click «Add a new user»
 * Do like shown here :
