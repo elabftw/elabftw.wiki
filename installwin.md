@@ -38,7 +38,7 @@ You can now close the shell.
 * On the XAMPP configuration panel, click on `Config` (Apache line) and `PHP (php.ini)` (or edit C:\xampp\php\php.ini)
 * Find the line `error_reporting =  E_ALL | E_STRICT` and replace it with 
 `error_reporting =  E_ALL & ~E_NOTICE`
-* Remove the ; in front of the line `extension=php_openssl.dll`
+* Find the line `;extension=php_openssl.dll` and remove the `;`
 * Save and close
 * Start Apache and MySQL via the xampp control panel.
 
