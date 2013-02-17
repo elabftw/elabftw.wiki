@@ -10,8 +10,11 @@ Welcome to the Windows install of eLabFTW :)
 
 Start control panel and the end of the install.
 
+# Autostart after boot
+On the XAMPP control panel, click on the red cross in the `Service` column for Apache and MySQL. This will allow autostarting them after booting Windows.
+
 # Install elabftw
-On the XAMPP configuration panel, click on Shell.
+On the XAMPP control panel, click on Shell.
 Type
 ~~~ sh
 cd htdocs
@@ -35,7 +38,7 @@ You can now close the shell.
 
 
 ## Enable SSL and tell php to shut up
-* On the XAMPP configuration panel, click on `Config` (Apache line) and `PHP (php.ini)` (or edit C:\xampp\php\php.ini)
+* On the XAMPP control panel, click on `Config` (Apache line) and `PHP (php.ini)` (or edit C:\xampp\php\php.ini)
 * Find the line `error_reporting =  E_ALL | E_STRICT` and replace it with 
 `error_reporting =  E_ALL & ~E_NOTICE`
 * Find the line `;extension=php_openssl.dll` and remove the `;`
