@@ -38,6 +38,7 @@ Do like this :
 ![phpmyadmin add user](http://i.imgur.com/kE1gtT1.png)
 
 ### 2) import the database structure :
+* Select the database `elabftw` you just created
 * Click the Import tab
 * Select the file C:\xampp\htdocs\elabftw\install\elabftw.sql
 * Click Go
