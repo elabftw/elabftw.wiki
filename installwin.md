@@ -6,7 +6,7 @@ Welcome to the Windows install of eLabFTW :)
 
 # Install xampp
 
-* [xampp direct link](http://www.apachefriends.org/download.php?xampp-win32-1.8.1-VC9-installer.exe)
+* [xampp installer direct link](http://www.apachefriends.org/download.php?xampp-win32-1.8.1-VC9-installer.exe)
 
 # Install elabftw
 Open XAMPP configuration panel and click on Shell.
@@ -23,11 +23,10 @@ set HTTPS_PROXY=proxy.address.com:3128
 git clone https://github.com/NicolasCARPi/elabftw.git
 ~~~
 
-# Create database 
 # SQL Part
-With MAMP comes phpmyadmin. We will use this interface to do this part easily.
+With XAMPP comes phpmyadmin. We will use this interface to do this part easily.
 
-* Go to http://localhost:8080/MAMP and click on the PhpMyAdmin tab.
+* Go to http://localhost/ and click on the PhpMyAdmin tab.
 * Click on the `privileges` tab
 * Click «Add a new user»
 * Do like shown here :
