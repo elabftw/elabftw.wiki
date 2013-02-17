@@ -28,25 +28,44 @@ git clone https://github.com/NicolasCARPi/elabftw.git
 With XAMPP comes phpmyadmin. We will use this interface to do this part easily.
 
 * Go to [http://localhost/phpmyadmin](http://localhost/phpmyadmin)
-* Click on the `privileges` tab
-* Click «Add a new user»
-* Do like shown here :
+### 1) create a user `elabftw` with all rights on the database `elabftw`
+Click Users, and Add user.
 
-![create user](http://i.imgur.com/DHWHN1N.png)
+Do like this :
 
-![create db](http://i.imgur.com/U4ydnCB.png)
+![phpmyadmin add user](http://i.imgur.com/kE1gtT1.png)
 
-Store this password somewhere, you will need it a second time (db_password in `admin/config.ini`).
-* Click Go
-* On the menu on the left, select the newly created database `elabftw`
+### 2) import the database structure :
 * Click the Import tab
 * Select the file C:\xampp\htdocs\elabftw\install\elabftw.sql
 * Click Go
 
-# Copying the config file
+# Editing the config file
+Copy the file `elabftw\admin\config.ini-EXAMPLE` to elabftw\admin\config.ini.
+
+Use Notepadd++, Textedit or any text editor to edit this file.
+
+## Final step
+Finally, point your browser to the install folder (install/) and read onscreen instructions.
+
+# Updating
+To update, click on Shell in XAMPP control panel and do :
 ~~~ sh
-copy admin\config-example.ini admin\config.ini
+$ cd htdocs\elabftw
+$ git pull
+$ php update.php
 ~~~
 
-# Editing the config file
-Use Notepadd++ or Textedit or any text editor.
+# Bonus stage
+* It's a good idea to use a php optimizer to increase speed. I recommand installing XCache.
+* You can show a TODOlist by pressing 't'.
+* You can duplicate an experiment in one click.
+* You can export in a .zip, a .pdf or a spreadsheet.
+* You can share an experiment by just sending the URL of the page to someone else.
+
+
+~Thank you for using eLabFTW :)
+
+http://www.elabftw.net
+
+\o/
