@@ -49,7 +49,7 @@ Copy the file `elabftw\admin\config.ini-EXAMPLE` to elabftw\admin\config.ini.
 Use Notepadd++, Textedit or any text editor to edit this file.
 
 ## Final step
-Finally, point your browser to the install folder (install/) and read onscreen instructions.
+Finally, point your browser to the [install folder](http://localhost/elabftw/install) (install/) and read onscreen instructions.
 
 # Updating
 To update, click on Shell in XAMPP control panel and do :
