@@ -14,7 +14,7 @@ Start control panel and the end of the install. Start Apache and Mysql.
 On the XAMPP configuration panel, click on Shell.
 Type
 ~~~ sh
-$ cd htdocs
+cd htdocs
 ~~~
 ## Export the proxy if needed :
 ~~~ sh
@@ -53,9 +53,9 @@ Finally, point your browser to the install folder (install/) and read onscreen i
 # Updating
 To update, click on Shell in XAMPP control panel and do :
 ~~~ sh
-$ cd htdocs\elabftw
-$ git pull
-$ php update.php
+cd htdocs\elabftw
+git pull
+php update.php
 ~~~
 
 # Bonus stage
