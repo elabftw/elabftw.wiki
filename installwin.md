@@ -7,9 +7,10 @@ Welcome to the Windows install of eLabFTW :)
 # Install xampp
 
 * [xampp installer direct link](http://www.apachefriends.org/download.php?xampp-win32-1.8.1-VC9-installer.exe)
+Start control panel and the end of the install. Start Apache and Mysql.
 
 # Install elabftw
-Open XAMPP configuration panel and click on Shell.
+On the XAMPP configuration panel, click on Shell.
 Type
 ~~~ sh
 $ cd htdocs
@@ -26,7 +27,7 @@ git clone https://github.com/NicolasCARPi/elabftw.git
 # SQL Part
 With XAMPP comes phpmyadmin. We will use this interface to do this part easily.
 
-* Go to http://localhost/ and click on the PhpMyAdmin tab.
+* Go to http://localhost/phpmyadmin
 * Click on the `privileges` tab
 * Click «Add a new user»
 * Do like shown here :
