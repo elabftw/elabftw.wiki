@@ -24,8 +24,20 @@ set HTTPS_PROXY=proxy.address.com:3128
 ~~~
 git clone https://github.com/NicolasCARPi/elabftw.git
 ~~~
+You can now close the shell.
 
-# SQL Part
+## Enable SSL and tell php to shut up
+* On the XAMPP configuration panel, click on `Config` (Apache line) and `PHP (php.ini)` (or edit C:\xampp\php\php.ini)
+* Find the line `error_reporting =  E_ALL | E_STRICT` and replace it with 
+~~~
+error_reporting =  E_ALL & ~E_NOTICE
+~~~
+* Remove the ; in front of the line `extension=php_openssl.dll`
+* Save and close
+* Restart Apache via the xampp control panel.
+
+
+## SQL Part
 With XAMPP comes phpmyadmin. We will use this interface to do this part easily.
 
 * Go to [http://localhost/phpmyadmin](http://localhost/phpmyadmin)
@@ -43,18 +55,12 @@ Do like this :
 * Select the file C:\xampp\htdocs\elabftw\install\elabftw.sql
 * Click Go
 
-# Editing the config file
+## Editing the config file
 Copy the file `elabftw\admin\config.ini-EXAMPLE` to elabftw\admin\config.ini.
 
 Use Notepadd++, Textedit or any text editor to edit this file.
 
-# Enable SSL
-* Edit C:\xampp\php\php (with file type Configuration Settings (.ini))
-* Remove the ; in front of the line extension=php_openssl.dll
-* Save and close
-* Restart Apache via the xampp control panel.
-
-## Final step
+# Final step
 Finally, point your browser to the [install folder](http://localhost/elabftw/install) (install/) and read onscreen instructions.
 
 # Updating
