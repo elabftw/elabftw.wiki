@@ -8,13 +8,19 @@ Welcome to the Windows install of eLabFTW :)
 
 * [xampp direct link](http://www.apachefriends.org/download.php?xampp-win32-1.8.1-VC9-installer.exe)
 
-# Get the files
-
-# Exporting the proxy :
-Open the shell from XAMPP configuration panel.
+# Install elabftw
+Open XAMPP configuration panel and click on Shell.
+Type
+~~~ sh
+$ cd htdocs
+~~~
+## Export the proxy if needed :
 ~~~ sh
 set HTTPS_PROXY=proxy.address.com:3128
 ~~~
+## Get the files
+~~~
+git clone 
 
 # Copying the config file
 ~~~ sh
