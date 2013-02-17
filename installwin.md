@@ -20,7 +20,28 @@ set HTTPS_PROXY=proxy.address.com:3128
 ~~~
 ## Get the files
 ~~~
-git clone 
+git clone https://github.com/NicolasCARPi/elabftw.git
+~~~
+
+# Create database 
+# SQL Part
+With MAMP comes phpmyadmin. We will use this interface to do this part easily.
+
+* Go to http://localhost:8080/MAMP and click on the PhpMyAdmin tab.
+* Click on the `privileges` tab
+* Click «Add a new user»
+* Do like shown here :
+
+![create user](http://i.imgur.com/DHWHN1N.png)
+
+![create db](http://i.imgur.com/U4ydnCB.png)
+
+Store this password somewhere, you will need it a second time (db_password in `admin/config.ini`).
+* Click Go
+* On the menu on the left, select the newly created database `elabftw`
+* Click the Import tab
+* Select the file C:\xampp\htdocs\elabftw\install\elabftw.sql
+* Click Go
 
 # Copying the config file
 ~~~ sh
