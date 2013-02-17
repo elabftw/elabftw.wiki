@@ -26,6 +26,14 @@ git clone https://github.com/NicolasCARPi/elabftw.git
 ~~~
 You can now close the shell.
 
+## Editing the config file
+* Click on `Explorer` on the XAMPP control panel.
+* Go to `htdocs\elabftw\admin`
+* Copy the file `config.ini-EXAMPLE` to `config.ini`.
+* Right click `config.ini` and click edit
+* Change the default values of the config file
+
+
 ## Enable SSL and tell php to shut up
 * On the XAMPP configuration panel, click on `Config` (Apache line) and `PHP (php.ini)` (or edit C:\xampp\php\php.ini)
 * Find the line `error_reporting =  E_ALL | E_STRICT` and replace it with 
@@ -52,11 +60,6 @@ Do like this :
 * Click the Import tab
 * Select the file C:\xampp\htdocs\elabftw\install\elabftw.sql
 * Click Go
-
-## Editing the config file
-Copy the file `elabftw\admin\config.ini-EXAMPLE` to elabftw\admin\config.ini.
-
-Use Notepadd++, Textedit or any text editor to edit this file.
 
 # Final step
 Finally, point your browser to the [install folder](http://localhost/elabftw/install) (install/) and read onscreen instructions.
