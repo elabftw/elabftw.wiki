@@ -48,6 +48,12 @@ Copy the file `elabftw\admin\config.ini-EXAMPLE` to elabftw\admin\config.ini.
 
 Use Notepadd++, Textedit or any text editor to edit this file.
 
+# Enable SSL
+* Edit C:\xampp\php\php (with file type Configuration Settings (.ini))
+* Remove the ; in front of the line extension=php_openssl.dll
+* Save and close
+* Restart Apache via the xampp control panel.
+
 ## Final step
 Finally, point your browser to the [install folder](http://localhost/elabftw/install) (install/) and read onscreen instructions.
 
