@@ -28,6 +28,7 @@ git clone https://github.com/NicolasCARPi/elabftw.git
 With XAMPP comes phpmyadmin. We will use this interface to do this part easily.
 
 * Go to [http://localhost/phpmyadmin](http://localhost/phpmyadmin)
+
 ### 1) create a user `elabftw` with all rights on the database `elabftw`
 Click Users, and Add user.
 
