@@ -7,6 +7,7 @@ Welcome to the Windows install of eLabFTW :)
 # Install xampp
 
 * [xampp installer direct link](http://www.apachefriends.org/download.php?xampp-win32-1.8.1-VC9-installer.exe)
+
 Start control panel and the end of the install. Start Apache and Mysql.
 
 # Install elabftw
