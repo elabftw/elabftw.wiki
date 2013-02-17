@@ -8,7 +8,7 @@ Welcome to the Windows install of eLabFTW :)
 
 * [xampp installer direct link](http://www.apachefriends.org/download.php?xampp-win32-1.8.1-VC9-installer.exe)
 
-Start control panel and the end of the install. Start Apache and Mysql.
+Start control panel and the end of the install.
 
 # Install elabftw
 On the XAMPP configuration panel, click on Shell.
@@ -32,7 +32,7 @@ You can now close the shell.
 `error_reporting =  E_ALL & ~E_NOTICE`
 * Remove the ; in front of the line `extension=php_openssl.dll`
 * Save and close
-* Restart Apache via the xampp control panel.
+* Start Apache and MySQL via the xampp control panel.
 
 
 ## SQL Part
