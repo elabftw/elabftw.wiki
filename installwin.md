@@ -37,11 +37,12 @@ You can now close the shell.
 * Change the default values of the config file
 
 
-## Enable SSL and tell php to shut up
+## Enable SSL, configure upload size and tell php to shut up
 * On the XAMPP control panel, click on `Config` (Apache line) and `PHP (php.ini)` (or edit C:\xampp\php\php.ini)
 * Find the line `error_reporting =  E_ALL | E_STRICT` and replace it with 
 `error_reporting =  E_ALL & ~E_NOTICE`
 * Find the line `;extension=php_openssl.dll` and remove the `;`
+* Find the line containing `upload_max_filesize` and change its value if you want to allow bigger files to be uploaded.
 * Save and close
 * Start Apache and MySQL via the xampp control panel.
 
