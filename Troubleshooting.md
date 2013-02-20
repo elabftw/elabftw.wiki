@@ -12,6 +12,10 @@ Here is the command for GNU/Linux :
 `$ sudo chown -R www-data:www-data /path/to/elabftw`
 Then visit again the _install/_ folder.
 
+Or you can do it manually :
+`$ mkdir -p /path/to/elabftw/uploads/export`
+`$ chmod 777 /path/to/elabftw/uploads /path/to/elabftw/uploads/export`
+
 
 ## Problem with the config file
 
