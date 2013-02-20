@@ -14,8 +14,10 @@ Then visit again the _install/_ folder.
 
 Or you can do it manually :
 
-`$ mkdir -p /path/to/elabftw/uploads/export`
-`$ chmod 777 /path/to/elabftw/uploads /path/to/elabftw/uploads/export`
+~~~ sh
+$ mkdir -p /path/to/elabftw/uploads/export
+$ chmod 777 /path/to/elabftw/uploads /path/to/elabftw/uploads/export
+~~~
 
 
 ## Problem with the config file
