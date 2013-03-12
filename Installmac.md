@@ -2,7 +2,7 @@ This guide assumes you want to install eLabFTW locally for your personnal used (
 
 # Git install
 We need git to get the files and keep the installation updated. You have several ways to install git on Mac OS X :
-* The recommanded way : [Git installers for OS X](https://code.google.com/p/git-osx-installer/downloads/list?can=3&q=&sort=-uploaded&colspec=Filename+Summary+Uploaded+Size+DownloadCount)
+* The recommanded way : [Git installers for OS X](https://code.google.com/p/git-osx-installer/downloads/list?can=3&q=&sort=-uploaded&colspec=Filename+Summary+Uploaded+Size+DownloadCount) Works for 10.6, 10.7 and 10.8
 * _via_ [MacPorts](https://www.google.fr/search?q=install+git+macports)
 * _via_ [Fink](https://www.google.fr/search?q=install+git+fink)
 * _via_ [Homebrew](https://www.google.fr/search?q=homebrew+install+git)
