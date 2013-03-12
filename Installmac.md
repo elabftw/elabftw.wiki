@@ -24,7 +24,7 @@ If you get a «Command not found», install [git](http://git-scm.com/).
 # SQL Part
 With MAMP comes phpmyadmin. We will use this interface to do this part easily.
 
-* Go to http://localhost:8080/MAMP and click on the PhpMyAdmin tab.
+* Go to http://localhost:8888/MAMP and click on the PhpMyAdmin tab.
 * Click on the `privileges` tab
 * Click «Add a new user»
 * Do like shown here :
@@ -46,6 +46,6 @@ That's it for the SQL part \o/
 * Open the folder /Applications/MAMP/htdocs/elabftw/admin
 * Copy the file `config.ini-EXAMPLE` and rename it `config.ini`
 * Open it in your favorite text editor and edit it.
-* Browse to : http://localhost:8080/elabftw/install and follow onscreen instructions.
+* Browse to : http://localhost:8888/elabftw/install and follow onscreen instructions.
 
 ENJOY ! and thanks for choosing eLabFTW, please [give me feedback](https://github.com/NicolasCARPi/elabftw/issues/new).
