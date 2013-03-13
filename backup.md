@@ -1,0 +1,1 @@
+This page shows you how to backup an existing elabftw installation.
