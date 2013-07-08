@@ -15,8 +15,8 @@ Then visit again the _install/_ folder.
 Or you can do it manually :
 
 ~~~ sh
-$ mkdir -p /path/to/elabftw/uploads/export
-$ chmod 777 /path/to/elabftw/uploads /path/to/elabftw/uploads/export
+$ mkdir -p /path/to/elabftw/uploads/{export,tmp}
+$ chmod -R 777 /path/to/elabftw/uploads
 ~~~
 
 
