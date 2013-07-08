@@ -18,7 +18,7 @@ date=$y$m$d
 # elab sql backup
 ###################
 # make a dump of the database in elabftw.sql file
-mysqldump -u root -p'PUT_YOUR_SQL_PASSWORD_HERE' elabftw > elabftw.sql
+mysqldump -u elabftw -p'PUT_YOUR_SQL_PASSWORD_HERE' elabftw > elabftw.sql
 
 # copy this file somewhere else using ssh (scp)
 scp -q elabftw.sql user@192.168.0.3:.backups/sql/elabftw-$date.sql
