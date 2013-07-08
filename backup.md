@@ -3,14 +3,47 @@ This page shows you how to backup an existing elabftw installation.
 There is basically two things to backup : the SQL database, and the `elabftw` folder (with your config file and your uploaded files).
 
 # Backup SQL database
+You'll want to have a little script that do the backup automatically.
+Here is the script I'm using, adapt it to your needs :
 ~~~ sh
-$ mysqldump -u elabftw -p'<YOUR_SQL_PASSWORD>' elabftw > elabftw.sql
+#!/bin/sh
+# backup.sh - Backup eLabFTW installation
+# ------------- 
+# Get clean date (make sure your version of date supports this option)
+y=`date --rfc-3339=date |awk -F '-' '{print $1}'|cut -c3-4`
+m=`date --rfc-3339=date |awk -F '-' '{print $2}'`
+d=`date --rfc-3339=date |awk -F '-' '{print $3}'`
+date=$y$m$d
+
+# elab sql backup
+###################
+# make a dump of the database in elabftw.sql file
+mysqldump -u root -p'PUT_YOUR_SQL_PASSWORD_HERE' elabftw > elabftw.sql
+
+# copy this file somewhere else using ssh (scp)
+scp -q elabftw.sql user@192.168.0.3:.backups/sql/elabftw-$date.sql
+
+# move the file to a local backup dir
+mv elabftw.sql /home/pi/.backups/sql/elabftw-$date.sql
+
+# www files backup
+###################
+# make a tarball of www
+tar czf www.tar.gz -C /var/ www
+
+# copy the tarball to somewhere else using ssh (scp)
+scp -q www.tar.gz user@192.168.0.3:.backups/www/www-$date.tar.gz && rm www.tar.gz
+
 ~~~
 If you don't remember your SQL password, look in the file `elabftw/admin/config.ini` !
-Then, copy `elabftw.sql` to somewhere else.
 
-# Backup the files
-Juste copy the `elabftw` folder somewhere else.
 
 # Making it automatic
-Read about what is a crontab, and how to use rsync with passwordless ssh.
+If you're under a GNU/Linux system, try :
+~~~sh
+export EDITOR=nano ; crontab -e
+~~~
+This will open a file, add this line at the bottom :
+00 04 * * * sh /path/to/script.sh
+
+This will run the script everyday at 4 am.
