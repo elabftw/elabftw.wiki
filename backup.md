@@ -38,12 +38,15 @@ scp -q www.tar.gz user@192.168.0.3:.backups/www/www-$date.tar.gz && rm www.tar.g
 If you don't remember your SQL password, look in the file `elabftw/admin/config.ini` !
 
 
-# Making it automatic
+# Making it automatic using cron
 If you're under a GNU/Linux system, try :
 ~~~sh
 export EDITOR=nano ; crontab -e
 ~~~
-This will open a file, add this line at the bottom :
+This will open a file  ![crontab](http://i.imgur.com/M0tcPu0.png)
+
+Add this line at the bottom :
+
 00 04 * * * sh /path/to/script.sh
 
 This will run the script everyday at 4 am.
