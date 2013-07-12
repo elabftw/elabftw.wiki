@@ -8,6 +8,10 @@ The main website is here http://www.elabftw.net.
 
 [Frequently Asked Questions](wiki/FAQ)
 
+[How to backup your installation](wiki/backup)
+
+[Install on a Raspberry Pi](wiki/raspberrypi)
+
 If you have a question, a suggestion or if you found a bug, please open a ticket [here](https://github.com/NicolasCARPi/elabftw/issues/new) (requires a Github.com account).
 
 ~Nico
