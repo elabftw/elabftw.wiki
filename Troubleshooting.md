@@ -40,6 +40,12 @@ You need to uncomment ;extension=gd.so in /etc/php.ini f and install the package
 Change the value of `upload_max_filesize` in your php.ini file.
 
 ## Manual intervention needed 
+If you get this message : «You need to install curl extension for php», it means that the curl extension is not installed (obviously !).
+
+To install it under ubuntu/debian : sudo apt-get install php5-curl.
+
+Also :
+
 You need to add the line `proxy = ` in your admin/config.ini file, just below the `debug = off` line. You can look at the file `admin/config.ini-EXAMPLE` to see how it's done.
 If you are behind a proxy add something like : `proxy = proxy.company.com:3128`, if not, just add `proxy = `. This will allow eLabFTW to check for updates.
 
