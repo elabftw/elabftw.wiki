@@ -37,7 +37,7 @@ That's because the gd extension of php isn't activated (deactivated by default o
 You need to uncomment ;extension=gd.so in /etc/php.ini f and install the package php-gd.
 
 ## I can't upload big files
-Change the value of `upload_max_filesize` in your php.ini file.
+Use a recent browser, like Firefox or Chrome. 
 
 ## Manual intervention needed 
 If you get this message : «You need to install curl extension for php», it means that the curl extension is not installed (obviously !).
