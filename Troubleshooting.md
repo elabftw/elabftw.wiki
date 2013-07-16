@@ -39,16 +39,13 @@ You need to uncomment ;extension=gd.so in /etc/php.ini f and install the package
 ## I can't upload big files
 Use a recent browser, like Firefox or Chrome. 
 
-## Manual intervention needed 
-If you get this message : «You need to install curl extension for php», it means that the curl extension is not installed (obviously !).
-
+## You need to install curl extension for php
 To install it under ubuntu/debian : sudo apt-get install php5-curl.
 
-Also :
+## Proxy setting not present
 
 You need to add the line `proxy = ` in your admin/config.ini file, just below the `debug = off` line. You can look at the file `admin/config.ini-EXAMPLE` to see how it's done.
 If you are behind a proxy add something like : `proxy = proxy.company.com:3128`, if not, just add `proxy = `. This will allow eLabFTW to check for updates.
-
 
 
 ## Couldn't connect to github to check for updates
