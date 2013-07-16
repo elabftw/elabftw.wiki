@@ -39,6 +39,10 @@ You need to uncomment ;extension=gd.so in /etc/php.ini f and install the package
 ## I can't upload big files
 Change the value of `upload_max_filesize` in your php.ini file.
 
+## Manual intervention needed 
+You need to add the line `proxy = ` in your admin/config.ini file, just below the `debug = off` line. You can look at the file `admin/config.ini-EXAMPLE` to see how it's done.
+If you are behind a proxy add something like : `proxy = proxy.company.com:3128`, if not, just add `proxy = `. This will allow eLabFTW to check for updates.
+
 
 
 
