@@ -51,4 +51,9 @@ If you are behind a proxy add something like : `proxy = proxy.company.com:3128`,
 
 
 
+## Couldn't connect to github to check for updates
+This probably means your proxy setting isn't good. Check in admin/config.ini file for the `proxy = ` line and complete it.
 
+Example : `proxy = proxy.company.com:3128`
+
+Example 2 : `proxy = www-cache:3128`
