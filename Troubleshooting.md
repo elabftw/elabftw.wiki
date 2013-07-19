@@ -11,6 +11,12 @@ $ mkdir -p uploads/{export,tmp}
 $ chmod -R 777 uploads
 ~~~
 
+## I'm uploading a file but it doesn't appear
+If you're under MAMP, check the file `/Applications/MAMP/logs/php_error.log`. If you see :
+
+`PHP Fatal error : Allowed memory size of 33554432 bytes exhausted...`
+
+It means that it ran out of memory trying to make a thumbnail of your uploaded image. To fix that edit the file php.ini, search for `memory_limit` and change 8M in 128M or more.
 
 ## Problem with the config file
 
