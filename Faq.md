@@ -12,13 +12,43 @@ _**- What about patents ?**_
 
 The lab notebook isn't needed anymore as the patent deposition is based on 'the first one to ask gets it'. There is no more of this 'I did the experiment 5 years ago, look at my notebook !'.
 
+_**- Why use eLabFTW ?**_
+
+* It's free and open source software
+* It improves the value of your experiments by allowing you to keep a good track of it
+* It makes searching your data as easy as a google search
+* Everything can be organized in your lab
+* It makes it easy to share information between co-workers or collaborators
+* It is simple to install and keep up to date
+* It works for Windows, Mac OS X, Linux, BSD, Solaris, _etc…_
+* Protected access with login/password (password is very securely stored as salted SHA-256 sum
+* It can be used by multiple users at the same time
+* You can have templates for experiments you do often
+* You can export an experiment as a PDF
+* You can export one or several experiments as a ZIP archive
+* You can duplicate experiments in one click
+* There is advanced search capabilities
+* The tagging system allows you to keep track of family of experiments
+* Experiments can have status like Running, Success, Need to be redone or Fail with color codes
+* You can link an experiment with an item from the database to retrieve in a click the plasmid/sirna/antibody/chemical you used
+* And it works the other way around, you can find all experiments done with a particular item from the database !
+* and much more…
+
+
 _**- Is this system stable ? Can I trust my data with it ?**_
 
-Yes it is stable, but having an automated [backup strategy](wiki/backup) is mandatory in order to be sure nothing will be lost.
+Yes it is stable, but having an automated [backup strategy](wiki/backup) is mandatory in order to be sure **nothing will be lost**.
+
+Being able to do backups is yet another advantage over paper (you can't backup paper !).
+
+Furthermore, eLabFTW was designed with security in mind from the ground up.
+
 
 _**- Is the data encrypted ?**_
 
 The MySQL database can be installed on a encrypted drive. And backup can be encrypted, too. But this has to be done by your system admininstrator.
+
+Also, as you need an account to access the data, no external individual can see your data !
 
 _**- Is eLabFTW still maintained ?**_
 
