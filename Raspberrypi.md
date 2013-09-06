@@ -54,7 +54,9 @@ sudo dd bs=1M if=/path/to/2013-07-26-wheezy-raspbian.img of=/dev/<NAME OF THE DE
 7. Wait.
 8. When it is done, remove the SD card from the computer.
 
-Now we will copy the image onto the SD card :
-* Mac : open a Terminal window (use Quickfind to find Terminal, it is usually in /Applications/Utilities)
+# Installing a LAMP stack (Apache, MySQL, PHP)
 
-Now use this command :
+# Installing eLabFTW
+
+# Installing a wiki
+
