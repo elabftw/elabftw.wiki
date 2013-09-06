@@ -2,15 +2,15 @@ Welcome :)
 
 The main website is here http://www.elabftw.net.
 
-[How to install eLabFTW](https://github.com/NicolasCARPi/elabftw#readme)
+* [How to install eLabFTW](https://github.com/NicolasCARPi/elabftw#readme)
 
-[Troubleshooting problems](wiki/Troubleshooting)
+* [Troubleshooting problems](wiki/Troubleshooting)
 
-[Frequently Asked Questions](wiki/FAQ)
+* [Frequently Asked Questions](wiki/FAQ)
 
-[How to backup your installation](wiki/backup)
+* [How to backup your installation](wiki/backup)
 
-[Install on a Raspberry Pi](wiki/raspberrypi)
+* [Full tutorial to get a server with a wiki and elabftw for your lab](wiki/raspberrypi)
 
 If you have a question, a suggestion or if you found a bug, please open a ticket [here](https://github.com/NicolasCARPi/elabftw/issues/new) (requires a Github.com account).
 
