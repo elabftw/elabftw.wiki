@@ -54,10 +54,6 @@ _**- Is eLabFTW still maintained ?**_
 
 As of today, (september 2013) I'm still actively working on it. Improvements are coming in a steady flow. There are good chances that I will continue to do so for a few years. In the unlikely event I'm not able to work on it anymore, anyone can continue the work, as the source code is available and well commented.
 
-_**- Does it run on intranet ?**_
-
-Yes, it was designed for that.
-
 _**-Can I try it before I install it ?**_
 
 Sure, there is a demo online here : [eLabFTW live DEMO](http://ec2-54-216-190-224.eu-west-1.compute.amazonaws.com/elabftw/experiments.php)
