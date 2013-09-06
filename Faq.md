@@ -57,3 +57,8 @@ As of today, (september 2013) I'm still actively working on it. Improvements are
 _**- Does it run on intranet ?**_
 
 Yes, it was designed for that.
+
+_**-Can I try it before I install it ?**_
+
+Sure, there is a demo online here : [eLabFTW live DEMO](http://ec2-54-216-190-224.eu-west-1.compute.amazonaws.com/elabftw/experiments.php)
+Login with username : **demo** and password **demo**
