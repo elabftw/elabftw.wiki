@@ -2,6 +2,12 @@ _**- Is it totally free ?**_
 
 YES. It is totally free and always will be. [https://www.gnu.org/philosophy/free-sw.html](Read more about the free software philosophy).
 
+_**- But how is it better than something I can buy ?**_
+
+The difference is huge. Because eLabFTW is not only free (as in beer), but it is free (as in speech). This means that you can have a look at the code (and improve it) and you can also redistribute the code with your improvements (someone made a fork for chemists for instance).
+
+Also, you cannot trust your data with something that acts like a **black box**. What if the data you upload on the server of a company can be read by someone else ? With eLabFTW, you install it on your own server, and you are the master of your data at all time.
+
 _**- What about patents ?**_
 
 The lab notebook isn't needed anymore as the patent deposition is based on 'the first one to ask gets it'. There is no more of this 'I did the experiment 5 years ago, look at my notebook !'.
