@@ -20,7 +20,7 @@ It means that it ran out of memory trying to make a thumbnail of your uploaded i
 
 ## Problem with the config file
 
-You need to copy the file admin/config-example.ini to admin/config.ini and edit it.
+You need to copy the file admin/config-example.php to admin/config.php and edit it.
 
 ## I can't export my (numerous) experiments in zip, I get an error 500.
 
@@ -32,7 +32,7 @@ Then restart your server :
 ## I don't see any thumbnails on the uploaded images
 
 That's because the gd extension of php isn't activated (deactivated by default on ArchLinux server)
-You need to uncomment ;extension=gd.so in /etc/php.ini f and install the package php-gd.
+You need to uncomment ;extension=gd.so in /etc/php.ini and install the package php-gd.
 
 ## I can't upload big files
 Use a recent browser, like Firefox or Chrome. 
@@ -42,13 +42,9 @@ To install it under ubuntu/debian : sudo apt-get install php5-curl.
 
 ## Proxy setting not present
 
-You need to add the line `proxy = ` in your admin/config.ini file, just below the `debug = off` line. You can look at the file `admin/config.ini-EXAMPLE` to see how it's done.
-If you are behind a proxy add something like : `proxy = proxy.company.com:3128`, if not, just add `proxy = `. This will allow eLabFTW to check for updates.
+You need to add the line `define('PROXY', 'proxy.example.com:3128');` in your admin/config.php file. You can look at the file `admin/config.php-EXAMPLE` to see how it's done.
+If you are behind a proxy add something like : `define('PROXY', 'proxy.example.com:3128');`, if not, just add `define('PROXY', '');`. This will allow eLabFTW to check for updates.
 
 
 ## Couldn't connect to github to check for updates
-This probably means your proxy setting isn't good. Check in admin/config.ini file for the `proxy = ` line and complete it.
-
-Example : `proxy = proxy.company.com:3128`
-
-Example 2 : `proxy = www-cache:3128`
+This probably means your proxy setting isn't good. Check in admin/config.php file for the `define('PROXY', '');` line and complete it.
