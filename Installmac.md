@@ -44,7 +44,7 @@ That's it for the SQL part \o/
 
 # Configuration
 * Open the folder /Applications/MAMP/htdocs/elabftw/admin
-* Copy the file `config.ini-EXAMPLE` and rename it `config.ini`
+* Copy the file `config.php-EXAMPLE` and rename it `config.php`
 * Open it in your favorite text editor and edit it.
 * Browse to : http://localhost:8888/elabftw/install and follow onscreen instructions.
 
