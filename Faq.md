@@ -1,6 +1,6 @@
 _**- Is it totally free ?**_
 
-YES. eLabFTW is free software, so it is totally free of charge and always will be. [https://www.gnu.org/philosophy/free-sw.html](Read more about the free software philosophy).
+YES. eLabFTW is free software, so it is totally free of charge and always will be. [Read more about the free software philosophy](https://www.gnu.org/philosophy/free-sw.html).
 
 _**- But how is it better than something I can buy ?**_
 
