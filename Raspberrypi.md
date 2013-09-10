@@ -37,26 +37,26 @@ Follow [this link](http://downloads.raspberrypi.org/raspbian_latest) to download
 * GNU/Linux : unzip 2013-07-26-wheezy-raspbian.zip
 
 ## Putting the image on the SD card
-1. Plug the SD card in your computer
-2. Open a Terminal window (on Mac there is an Application called Terminal)
-3. Type :
+* Plug the SD card in your computer
+* Open a Terminal window (on Mac there is an Application called Terminal)
+* Type :
 
 ~~~sh
 df -h
 ~~~
 
-4. Spot your SD card name (something like /dev/sdb1, /dev/mmcblk0 or /dev/disk1s1)
-5. Umount it :
-* Mac : diskutil umount /Volumes/Untitled
-* GNU/Linux : sudo umount /dev/<NAME OF THE DEVICE>
-6. Now we will copy the image, be **very** careful with this step, as you can loose all your data if you select the wrong device !
+* Spot your SD card name (something like /dev/sdb1, /dev/mmcblk0 or /dev/disk1s1)
+* Umount it :
+** Mac : diskutil umount /Volumes/Untitled
+** GNU/Linux : sudo umount /dev/<NAME OF THE DEVICE>
+* Now we will copy the image, be **very** careful with this step, as you can loose all your data if you select the wrong device !
 
 ~~~sh
 sudo dd bs=1M if=/path/to/2013-07-26-wheezy-raspbian.img of=/dev/<NAME OF THE DEVICE>
 ~~~
 
-7. Wait.
-8. When it is done, remove the SD card from the computer.
+* Wait.
+* When it is done, remove the SD card from the computer.
 
 # Installing a LAMP stack (Apache, MySQL, PHP)
 
