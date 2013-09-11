@@ -157,7 +157,14 @@ sudo apt-get install git
 And then follow the instructions [here](https://github.com/NicolasCARPi/elabftw/#readme).
 
 # Installing a wiki
-You can install [mediawiki](https://www.mediawiki.org/wiki/MediaWiki) but it is quite slow and needs a lot of tweaking with its caching capabilities to make it fast.
+[Mediawiki](https://www.mediawiki.org/wiki/MediaWiki) is the best wiki out there (it's the one powering Wikipedia !). But it's huge and can be quite slow on a Raspberry.
 
-So maybe here the best is to go for a simple wiki.
+Two solutions :
+* Install Mediawiki and tweak the caching config to improve page load
+* Install a lightweight wiki.
+
+In our lab, we have mediawiki, basically, in your LocalSettings.php, change the value of $wgMainCacheType to CACHE_ACCEL and make sure that the directory specified in $wgCacheDirectory is writable by www-data (the Apache server).
+If you installed xcache like I told you to do previously, it should work fine.
+
+To install Mediawiki, read [the official configuration](https://www.mediawiki.org/wiki/Installation).
 
