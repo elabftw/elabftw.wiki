@@ -58,9 +58,105 @@ sudo dd bs=1M if=/path/to/2013-07-26-wheezy-raspbian.img of=/dev/<NAME OF THE DE
 * Wait.
 * When it is done, remove the SD card from the computer.
 
+# First configuration
+## Connecting to the RPI
+Connect the raspberry pi with a network cable and ssh to it :
+
+~~~sh
+ssh pi@12.34.56.78
+~~~
+
+If you don't know the IP address, you can try to find it on the network with arp like so :
+
+~~~sh
+arp -a | grep b8:27:eb | grep -Eo '[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}'
+~~~
+This will give you the IP addresses of all RPI on the network.
+
+The password is `raspberry`.
+
+## Connecting without a password with a SSH key
+Create a folder for ssh
+
+~~~sh
+mkdir .ssh
+~~~
+Then exit this shell by typing `exit` or pressing Ctrl+d. You are now back on your computer.
+
+Now we will create a private and a public ssh keys :
+
+~~~sh
+ssh-keygen -t rsa -C "your_email@example.com"
+~~~
+Don't enter a passphrase.
+
+Now we will copy the ssh public key to the RPI :
+
+~~~sh
+scp .ssh/id_rsa.pub pi@192.168.0.3:.ssh/authorized_keys
+~~~
+Now when you do :
+
+~~~sh
+ssh pi@12.34.56.78
+~~~
+You won't be asked for a password ;)
+
+## Updating and stuff
+### Change your password
+
+~~~sh
+passwd
+~~~
+Put a password for the root user also :
+
+~~~sh
+sudo su -
+passwd
+~~~
+
+Now update the packages (you are still with the root user) :
+
+~~~sh
+apt-get update
+apt-get upgrade
+~~~
+If you are behind a proxy :
+
+~~~sh
+# nano /etc/apt/apt.conf.d/80proxy
+Add this line :
+Acquire::http::proxy "http://proxy.company.com:3128";
+~~~
+
+When everything is updated, expand the partitions and reboot :
+
+~~~sh
+raspi-config
+reboot
+~~~
+
+One other thing you might want to do is install zsh and replace bash.
+
 # Installing a LAMP stack (Apache, MySQL, PHP)
 
+~~~sh
+sudo apt-get install apache2 mysql-server mysql-client php5 libapache2-mod-php5 php5-mysql phpmyadmin php5-xcache
+~~~
+* Apache is the server (that will server webpages requested by a browser)
+* MySQL is the database (where you store data)
+* PHP is a server-side language allowing you to grab data from MySQL
+* PHPMyAdmin is a friendly interface for MySQL administration
+* XCache is to make php go faster (by caching bytecode).
+
 # Installing eLabFTW
+~~~sh
+sudo apt-get install git
+~~~
+And then follow the instructions [here](https://github.com/NicolasCARPi/elabftw/#readme).
 
 # Installing a wiki
+You can install [mediawiki](https://www.mediawiki.org/wiki/MediaWiki) but it is quite slow and needs a lot of tweaking with its caching capabilities to make it fast.
+
+So maybe here the best is to go for a simple wiki.
 
