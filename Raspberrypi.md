@@ -76,12 +76,13 @@ This will give you the IP addresses of all RPI on the network.
 The password is `raspberry`.
 
 ## Connecting without a password with a SSH key
-Create a folder for ssh
+Create a folder for ssh on the RPI
 
 ~~~sh
 mkdir .ssh
 ~~~
 Then exit this shell by typing `exit` or pressing Ctrl+d. You are now back on your computer.
+Create the same folder on your local machine using the same command.
 
 Now we will create a private and a public ssh keys :
 
@@ -93,7 +94,7 @@ Don't enter a passphrase.
 Now we will copy the ssh public key to the RPI :
 
 ~~~sh
-scp .ssh/id_rsa.pub pi@192.168.0.3:.ssh/authorized_keys
+scp .ssh/id_rsa.pub pi@12.34.56.78:.ssh/authorized_keys
 ~~~
 Now when you do :
 
