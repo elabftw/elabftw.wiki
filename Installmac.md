@@ -15,6 +15,7 @@ We need git to get the files and keep the installation updated. You have several
 Open the application Terminal and enter these commands :
 
 ~~~ sh
+$ cd /Applications/MAMP/htdocs
 $ git clone https://github.com/NicolasCARPi/elabftw.git
 ~~~
 (this will create a folder `elabftw`)
@@ -49,7 +50,7 @@ With MAMP comes phpmyadmin. We will use this interface to do this part easily.
 
 ![create db](http://i.imgur.com/U4ydnCB.png)
 
-Store this password somewhere, you will need it a second time (db_password in `admin/config.ini`).
+Store this password somewhere, you will need it a second time (db_password in `admin/config.php`).
 * Click Go
 * On the menu on the left, select the newly created database `elabftw`
 * Click the Import tab
