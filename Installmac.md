@@ -12,6 +12,8 @@ We need git to get the files and keep the installation updated. You have several
 * Start it.
 
 # Get latest stable version via git :
+Open the application Terminal and enter these commands :
+
 ~~~ sh
 $ git clone https://github.com/NicolasCARPi/elabftw.git
 ~~~
