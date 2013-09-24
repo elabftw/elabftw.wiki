@@ -11,15 +11,29 @@ We need git to get the files and keep the installation updated. You have several
 * Download and install [MAMP](http://www.mamp.info/en/index.html).
 * Start it.
 
-# PHP Part
-Open your terminal (Applications > Utilities > Terminal) and enter these commands (without the '$'):
+# Get latest stable version via git :
 ~~~ sh
-$ cd /Applications/MAMP/htdocs
 $ git clone https://github.com/NicolasCARPi/elabftw.git
 ~~~
 (this will create a folder `elabftw`)
-If you cannot connect, try exporting your proxy settings in your shell.
-If you get a «Command not found», install [git](http://git-scm.com/).
+
+If you cannot connect, try exporting your proxy settings in your shell like so :
+~~~ sh
+$ export https_proxy="proxy.example.com:3128"
+~~~
+If you still cannot connect, tell git your proxy :
+~~~ sh
+$ git config --global http.proxy http://proxy.example.com:8080
+~~~
+
+If you can't install git or don't manage to get the files, you can [download a zip archive](https://github.com/NicolasCARPi/elabftw/archive/master.zip). But it's better to use git, it will allow easier updates.
+
+# Create the uploads folders and fix the permissions
+~~~ sh
+$ cd elabftw
+$ mkdir -p uploads/{tmp,export}
+$ chmod -R 777 uploads
+~~~
 
 # SQL Part
 With MAMP comes phpmyadmin. We will use this interface to do this part easily.
