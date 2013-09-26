@@ -12,6 +12,8 @@ The main website is here http://www.elabftw.net.
 
 * [Full tutorial to get a server with a wiki and elabftw for your lab](wiki/raspberrypi)
 
+* [Security considerations](wiki/security)
+
 If you have a question, a suggestion or if you found a bug, please open a ticket [here](https://github.com/NicolasCARPi/elabftw/issues/new) (requires a Github.com account).
 
 ~Nico
