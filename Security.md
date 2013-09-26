@@ -6,7 +6,7 @@ Before we begin, you should keep in mind that every informatic system can be bro
 That being said, a lot can be done to make it very difficult for someone to crack your server.
 
 # Apache configurations
-Open the apache config file (can be /etc/apache2/httpd.conf, or /etc/apache2/apache.conf, or /usr/local/etc/apache2/httpd.conf, …).
+Open the apache config file (can be `/etc/apache2/httpd.conf`, or `/etc/apache2/apache.conf`, `/usr/local/etc/apache2/httpd.conf`, …).
 
 ## Do not display informations on Apache version and OS
 By default, the web server will send Apache and php version numbers. We don't want an attacker to know this. Find the line with `ServerTokens` and set it to `Prod`
@@ -15,5 +15,19 @@ By default, the web server will send Apache and php version numbers. We don't wa
 ServerTokens Prod
 ~~~
 
+## Enable SSL (HTTPS)
+https://httpd.apache.org/docs/current/ssl/ssl_howto.html
+
+## Want more ?
+Google "secure apache".
+
 
 # PHP configurations
+Open the php config file (can be `/etc/php/php.ini`).
+
+## Add httpOnly flag to the cookie
+This makes the cookie inaccessible to browser scripting languages such as JavaScript
+
+~~~sh
+session.cookie_httponly = true
+~~~
