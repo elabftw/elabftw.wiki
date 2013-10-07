@@ -11,6 +11,24 @@ $ mkdir -p uploads/{export,tmp}
 $ chmod -R 777 uploads
 ~~~
 
+## The `openssl` extension is not loaded
+First check that it is installed :
+
+~~~sh
+$ sudo apt-get install php5-openssl
+~~~
+Depending on your distribution you might need to enable this extension by editing your main php.ini file. It's probably located in `/etc/php/php.ini` or `/etc/php5/apache2/php.ini`. Uncomment the line `extension=openssl.so` (remove the ; at the beginning).
+
+Now reload the Apache server :
+
+~~~sh
+$ sudo service apache2 reload
+~~~
+
+## The `gd` extension is not loaded
+Read the paragraph above and replace `openssl` by `gd`.
+
+
 ## I'm uploading a file but it doesn't appear
 If you're under MAMP, check the file `/Applications/MAMP/logs/php_error.log`. If you see :
 
