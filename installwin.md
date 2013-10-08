@@ -27,6 +27,20 @@ set HTTPS_PROXY=proxy.address.com:3128
 ~~~
 git clone https://github.com/NicolasCARPi/elabftw.git
 ~~~
+If you get something like :
+`git is not recognized as an internal or external command, operable program or batch file`.
+It's because the `git` binary is not in your PATH (it means Windows can't find it).
+So you need to :
+* Right-Click on My Computer
+* Click Advanced System Settings link from the left side column
+* Click Environment Variables in the bottom of the window
+* Then under System Variables look for the path variable and click edit
+* Add the pwd to git’s bin and cmd at the end of the string like this:
+
+~~~sh
+;C:\Program Files (x86)\Git\bin;C:\Program Files (x86)\Git\cmd
+~~~
+
 You can now close the shell.
 
 ## Editing the config file
