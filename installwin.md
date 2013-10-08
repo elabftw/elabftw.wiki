@@ -33,7 +33,7 @@ You can now close the shell.
 * Click on `Explorer` on the XAMPP control panel.
 * Go to `htdocs\elabftw\admin`
 * Copy the file `config.php-EXAMPLE` to `config.php`.
-* Right click `config.ini` and select Edit
+* Right click `config.php` and select Edit
 * Change the default values of the config file
 
 
