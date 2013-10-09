@@ -54,13 +54,6 @@ So you need to :
 
 You can now close the shell.
 
-## Editing the config file
-* Click on `Explorer` on the XAMPP control panel.
-* Go to `htdocs\elabftw\admin`
-* Copy the file `config.php-EXAMPLE` to `config.php`.
-* Right click `config.php` and select Edit
-* Change the default values of the config file
-
 
 ## Enable SSL, configure upload size and tell php to shut up
 * On the XAMPP control panel, click on `Config` (Apache line) and `PHP (php.ini)` (or edit C:\xampp\php\php.ini)
