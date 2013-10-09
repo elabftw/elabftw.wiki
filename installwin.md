@@ -3,11 +3,21 @@ Welcome to the Windows install of eLabFTW :)
 # Install git
 
 * [git installer direct link](http://git-scm.com/download/win)
+
 Be sure to select  ***Run git from the Windows Command Prompt***, or you will have to add git to your PATH manually.
 
 # Install xampp
 
 * [xampp installer direct link](http://www.apachefriends.org/download.php?xampp-win32-1.8.1-VC9-installer.exe)
+
+On the select components screen, select :
+* Apache
+* MySQL
+* phpMyAdmin
+
+Install it to C:\xampp (this is the default location).
+
+Untick the Learn more about Bitnami checkbox.
 
 Start control panel and the end of the install.
 
