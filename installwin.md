@@ -3,6 +3,7 @@ Welcome to the Windows install of eLabFTW :)
 # Install git
 
 * [git installer direct link](http://git-scm.com/download/win)
+Be sure to select  ***Run git from the Windows Command Prompt***, or you will have to add git to your PATH manually.
 
 # Install xampp
 
