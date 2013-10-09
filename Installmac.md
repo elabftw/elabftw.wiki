@@ -31,13 +31,6 @@ $ git config --global http.proxy http://proxy.example.com:8080
 
 If you can't install git or don't manage to get the files, you can [download a zip archive](https://github.com/NicolasCARPi/elabftw/archive/master.zip). But it's better to use git, it will allow easier updates.
 
-# Create the uploads folders and fix the permissions
-~~~ sh
-$ cd elabftw
-$ mkdir -p uploads/{tmp,export}
-$ chmod -R 777 uploads
-~~~
-
 # SQL Part
 With MAMP comes phpmyadmin. We will use this interface to do this part easily.
 
@@ -50,7 +43,7 @@ With MAMP comes phpmyadmin. We will use this interface to do this part easily.
 
 ![create db](http://i.imgur.com/U4ydnCB.png)
 
-Store this password somewhere, you will need it a second time (db_password in `admin/config.php`).
+Store this password somewhere, you will need it a second time during the install.
 * Click Go
 * On the menu on the left, select the newly created database `elabftw`
 * Click the Import tab
@@ -59,10 +52,7 @@ Store this password somewhere, you will need it a second time (db_password in `a
 
 That's it for the SQL part \o/
 
-# Configuration
-* Open the folder /Applications/MAMP/htdocs/elabftw/admin
-* Copy the file `config.php-EXAMPLE` and rename it `config.php`
-* Open it in your favorite text editor and edit it.
+# Final step
 * Browse to : http://localhost:8888/elabftw/install and follow onscreen instructions.
 
 ENJOY ! and thanks for choosing eLabFTW, please [give me feedback](https://github.com/NicolasCARPi/elabftw/issues/new).
