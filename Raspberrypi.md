@@ -55,6 +55,10 @@ df -h
 sudo dd bs=1M if=/path/to/2013-07-26-wheezy-raspbian.img of=/dev/<NAME OF THE DEVICE>
 ~~~
 
+IMPORTANT : use the name like /dev/mmcblk0 and not /dev/mmcblk0p1.
+Or use /dev/sdc and not /dev/sdc1 !
+
+Do not put a partition number, it will fail.
 * Wait.
 * When it is done, remove the SD card from the computer.
 
