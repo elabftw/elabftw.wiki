@@ -58,3 +58,15 @@ _**-Can I try it before I install it ?**_
 
 Sure, there is a demo online here : [eLabFTW live DEMO](http://demo.elabftw.net)
 Login with username : **demo** and password **demo**
+
+_**-But what about the others ELN out there ?**_
+
+First I'll only speak about the others free and open source lab notebook. Because there is no point in comparing free and privative software, as it's not the same philosophy at all !
+
+* Labtrove : labtrove is a glorified Wordpress plugin. Unfortunately, I didn't manage to install it so I can't really talk about it...
+
+* Indigo : It's for chemists only and it's in Java :/
+
+* Electronic laboratory notebook on sourceforge : Looks like it was made in 1999, poorly written, only client (no server), java.
+
+* MediaWiki : although it's very nice to have a wiki in your team, this is not designed to be an electronic lab notebook. So you should definitely have a wiki, but don't use it to store your experiments !
