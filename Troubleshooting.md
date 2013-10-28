@@ -1,6 +1,36 @@
 Everything is described in the [README](https://github.com/NicolasCARPi/elabftw/blob/master/README.md) file.
 
 However, if you still have troubles having everything running properly, read ahead.
+
+## Switch to HTTPS
+For security reasons, it is now mandatory to use eLabFTW entirely through SSL.
+There are numerous documentation around the web to [enable SSL with Apache](https://httpd.apache.org/docs/current/ssl/ssl_howto.html). Here is a quick howto for Debian/Ubuntu/Raspbian users :
+
+~~~sh
+# Become root (you will avoid typing sudo each time)
+$ sudo su -
+# make sure you have openssl
+-> apt-get install openssl
+# create a self-signed certificate
+-> cd /etc/ssl/certs
+-> openssl genrsa -des3 -out server.orig.key 2048
+-> openssl rsa -in server.orig.key -out server.key
+-> openssl req -new -key server.key -out server.csr
+-> openssl x509 -req -days 9999 -in server.csr -signkey server.key -out server.crt
+# edit the ssl apache config file ($EDITOR can be nano, vim, emacs, etc…)
+-> $EDITOR /etc/apach2/sites-available/default-ssl
+# make sure SSLCertificateFile and SSLCertificateKeyFile point to the files you just created
+# enable the SSL site
+-> a2ensite default-ssl
+# restart Apache
+-> service apache2 restart
+~~~
+
+Now try to access your site with https instead of http. You will need to accept the self signed certificate.
+
+If that doesn't work, [google your way out of it](https://www.google.fr/search?q=apache2+enable+ssl).
+
+
 ##  Failed creating _uploads/_ directory :
 
 If eLabFTW couldn't create an _uploads_ folder, that's because the httpd user (www-data on Debian/Ubuntu) didn't have the necessary rights. To fix it do this in the terminal :
