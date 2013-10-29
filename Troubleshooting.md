@@ -10,6 +10,7 @@ There are numerous documentation around the web to [enable SSL with Apache](http
 # Become root (you will avoid typing sudo each time)
 $ sudo su -
 # make sure you have openssl
+-> apt-get update
 -> apt-get install openssl
 # create a self-signed certificate
 -> cd /etc/ssl/certs
