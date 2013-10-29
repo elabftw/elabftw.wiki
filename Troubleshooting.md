@@ -12,17 +12,26 @@ $ sudo su -
 # make sure you have openssl
 -> apt-get update
 -> apt-get install openssl
-# create a self-signed certificate
+# go to the right directory
 -> cd /etc/ssl/certs
+# create a private key (you need to put a password on that)
 -> openssl genrsa -des3 -out server.orig.key 2048
+# now we remove the password on that key (so you have to type the password you just entered the step before)
 -> openssl rsa -in server.orig.key -out server.key
+# create the Certificate Signing Request
+# DO NOT set a password here
 -> openssl req -new -key server.key -out server.csr
+# finally, the self signed certificate
 -> openssl x509 -req -days 9999 -in server.csr -signkey server.key -out server.crt
 # edit the ssl apache config file ($EDITOR can be nano, vim, emacs, etc…)
--> $EDITOR /etc/apach2/sites-available/default-ssl
+-> $EDITOR /etc/apache2/sites-available/default-ssl
 # make sure SSLCertificateFile and SSLCertificateKeyFile point to the files you just created
+# SSLCertificateFile /etc/ssl/certs/server.crt
+# SSLCertificateKeyFile /etc/ssl/certs/server.key
 # enable the SSL site
 -> a2ensite default-ssl
+# enable the SSL module
+-> a2enmod ssl
 # restart Apache
 -> service apache2 restart
 ~~~
