@@ -72,3 +72,7 @@ First I'll only speak about the others free and open source lab notebook. Becaus
 * MediaWiki : although it's very nice to have a wiki in your team, this is not designed to be an electronic lab notebook. So you should definitely have a wiki, but don't use it to store your experiments !
 
 * Mylabbook : based on Drupal. So you need to have all the Drupal stuff around. I used Drupal in the past, it's way too complicated !
+
+* Labbook : still stuck in 1999.
+
+* Cynote : I'll have to try it. Looks poor on features.
