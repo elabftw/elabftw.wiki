@@ -73,6 +73,6 @@ First I'll only speak about the others free and open source lab notebook. Becaus
 
 * Mylabbook : based on Drupal. So you need to have all the Drupal stuff around. I used Drupal in the past, it's way too complicated !
 
-* Labbook : still stuck in 1999.
+* Labbook : A perl based software, still stuck in 1999 and virtually impossible to install/use.
 
 * Cynote : I'll have to try it. Looks poor on features.
