@@ -51,7 +51,7 @@ mv server.key /Applications/MAMP/conf/ssl
 
 ### Edit the ssl configuration file
 Edit the file located in `/Applications/MAMP/conf/apache/extra/httpd-ssl.conf`.
-You can find a working file here. Basically you just have to edit the lines `SSLCertificateFile` and `SSLCertificateKeyFile` so they point to the files we put in `/Applications/MAMP/conf/ssl`. And also change the line `DocumentRoot` so it points to `/Applications/MAMP/htdocs`.
+You can find a working file [here](https://raw.github.com/NicolasCARPi/elabftw/master/install/httpd-ssl.conf). Basically you just have to edit the lines `SSLCertificateFile` and `SSLCertificateKeyFile` so they point to the files we put in `/Applications/MAMP/conf/ssl`. And also change the line `DocumentRoot` so it points to `/Applications/MAMP/htdocs`.
 
 ### Tell Apache to use this file 
 Edit the file located in `/Applications/MAMP/conf/apache/httpd.conf`.
