@@ -1,4 +1,4 @@
-This guide assumes you want to install eLabFTW locally for your personnal used (not shared with other team members).
+This guide assumes you want to install eLabFTW locally for your personnal use (not shared with other team members).
 
 # Git install
 We need git to get the files and keep the installation updated. You have several ways to install git on Mac OS X :
