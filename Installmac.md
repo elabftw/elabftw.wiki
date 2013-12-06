@@ -7,9 +7,60 @@ We need git to get the files and keep the installation updated. You have several
 * _via_ [Fink](https://www.google.fr/search?q=install+git+fink)
 * _via_ [Homebrew](https://www.google.fr/search?q=homebrew+install+git)
 
-# MAMP install
-* Download and install [MAMP](http://www.mamp.info/en/index.html).
-* Start it.
+# MAMP (Macintosh Apache Mysql Php)
+## Install 
+Download and install [MAMP](http://www.mamp.info/en/index.html). Don't take MAMP Pro.
+
+## Enable SSL (HTTPS)
+Open your terminal (in /Applications/Utilities) and copy paste this :
+
+### Generate a private key
+~~~sh
+openssl genrsa -des3 -out server.key 1024
+~~~
+
+Enter a simple password here (we will remove it afterwards).
+
+### Generate Certificate Signing Request (CSR)
+~~~sh
+openssl req -new -key server.key -out server.csr
+~~~
+
+Enter the password you just used.
+You don't really care about answering the questions.
+Don't put password in the end.
+
+### Generate the certificate
+~~~sh
+openssl x509 -req -days 365 -in server.csr -signkey server.key -out server.crt
+~~~
+Enter the password you used at the beginning.
+
+### Remove password from the server key
+~~~sh
+cp server.key server.tmp
+openssl rsa -in server.tmp -out server.key
+~~~
+
+### Move the files to the right place
+
+~~~sh
+mv server.crt /Applications/MAMP/conf/ssl
+mv server.key /Applications/MAMP/conf/ssl
+~~~
+
+### Edit the ssl configuration file
+Edit the file located in `/Applications/MAMP/conf/apache/extra/httpd-ssl.conf`.
+You can find a working file here. Basically you just have to edit the lines `SSLCertificateFile` and `SSLCertificateKeyFile` so they point to the files we put in `/Applications/MAMP/conf/ssl`. And also change the line `DocumentRoot` so it points to `/Applications/MAMP/htdocs`.
+
+### Tell Apache to use this file 
+Edit the file located in `/Applications/MAMP/conf/apache/httpd.conf`.
+Uncomment the line `Include /Applications/MAMP/conf/apache/extra/httpd-ssl.conf` (remove the #; the line is located near the end of the file).
+
+## Start MAMP
+Open the MAMP application and start the servers. If both are green, it's good. Otherwise check the log files (in `/Applications/MAMP/log`).
+
+Test that everything is working by going to https://localhost/MAMP. You should see a warning that the certificate is not signed and cannot be trusted, which is expected because we just created it ;)
 
 # Get latest stable version via git :
 Open the application Terminal and enter these commands :
@@ -35,8 +86,8 @@ If you can't install git or don't manage to get the files, you can [download a z
 With MAMP comes phpmyadmin. We will use this interface to do this part easily.
 
 * Go to http://localhost:8888/MAMP and click on the PhpMyAdmin tab.
-* Click on the `privileges` tab
-* Click «Add a new user»
+* Click on the `Users` tab
+* Click «Add user»
 * Do like shown here :
 
 ![create user](http://i.imgur.com/DHWHN1N.png)
@@ -53,6 +104,6 @@ Store this password somewhere, you will need it a second time during the install
 That's it for the SQL part \o/
 
 # Final step
-* Browse to : http://localhost:8888/elabftw/install and follow onscreen instructions.
+* Browse to : https://localhost/elabftw/install and follow onscreen instructions.
 
 ENJOY ! and thanks for choosing eLabFTW, please [give me feedback](https://github.com/NicolasCARPi/elabftw/issues/new).
