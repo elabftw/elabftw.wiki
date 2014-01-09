@@ -76,3 +76,11 @@ First I'll only speak about the others free and open source lab notebook. Becaus
 * Labbook : A perl based software, still stuck in 1999 and virtually impossible to install/use.
 
 * Cynote : I'll have to try it. Looks poor on features.
+
+_**-What about compliance to standards ?**_
+eLabFTW tries to comply to the following standards :
+
+* [Code of Federal Regulations Title 21, paragraph 11](http://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfcfr/CFRSearch.cfm?CFRPart=11)
+* [FERPA](http://www.ed.gov/policy/gen/guid/fpco/ferpa/index.html)
+* [HIPAA](http://www.hhs.gov/ocr/privacy/)
+* [FISMA](http://en.wikipedia.org/wiki/Federal_Information_Security_Management_Act_of_2002#Compliance_framework_defined_by_FISMA_and_supporting_standards)
