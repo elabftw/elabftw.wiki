@@ -32,6 +32,9 @@ _**- Why use eLabFTW ?**_
 * Experiments can have status like Running, Success, Need to be redone or Fail with color codes
 * You can link an experiment with an item from the database to retrieve in a click the plasmid/sirna/antibody/chemical you used
 * And it works the other way around, you can find all experiments done with a particular item from the database !
+* There is a locking mechanism preventing further edition
+* You can prevent users from deleting experiments
+* You can comment on an experiment (if it's not your experiment)
 * and much more…
 
 
