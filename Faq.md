@@ -78,7 +78,7 @@ First I'll only speak about the others free and open source lab notebook. Becaus
 
 * Labbook : A perl based software, still stuck in 1999 and virtually impossible to install/use.
 
-* Cynote : I'll have to try it. Looks poor on features.
+* Cynote : I cannot manage to download it !
 
 _**-What about compliance to standards ?**_
 eLabFTW tries to comply to the following standards :
