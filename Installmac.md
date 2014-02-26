@@ -107,3 +107,30 @@ That's it for the SQL part \o/
 * Browse to : https://localhost/elabftw/install and follow onscreen instructions.
 
 ENJOY ! and thanks for choosing eLabFTW, please [give me feedback](https://github.com/NicolasCARPi/elabftw/issues/new).
+
+# Updating
+To update, you would normally do :
+
+~~~sh
+cd /Applications/MAMP/htdocs/elabftw
+git pull
+php update.php
+~~~
+
+But with MAMP the `php` command will use the php from Mac OS X and you'll get an error like :
+
+~~~sh
+Warning: PDO::__construct(): [2002] No such file or directory (trying to
+   connect via [1]unix:///var/mysql/mysql.sock) in
+   /Applications/MAMP/htdocs/elabftw/inc/connect.php on line 34
+   Error : SQLSTATE[HY000] [2002] No such file or
+   directory
+~~~
+
+So you need to call the php from MAMP like this :
+
+~~~sh
+/Applications/MAMP/bin/php/php5.3.6/bin/php update.php
+~~~
+
+It might not be php5.3.6 so use Tab for autocompletion of folders names ;)
