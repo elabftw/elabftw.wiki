@@ -24,6 +24,13 @@ Start control panel and the end of the install.
 # Autostart after boot
 On the XAMPP control panel, click on the red cross in the `Service` column for Apache and MySQL. This will allow autostarting them after booting Windows.
 
+# Configure XAMPP with HTTPS.
+eLabFTW needs to run in HTTPS. I know it doesn't make a difference for you as you are trying to run it locally, but remember this software is designed to be installed on a server ;)
+
+So we need to enable HTTPS in Xampp. Maybe if I have time I'll do a howto. For now you'll have to follow an external one : http://robsnotebook.com/xampp-ssl-encrypt-passwords
+
+Make sure you can access https://localhost.
+
 # Install elabftw
 On the XAMPP control panel, click on Shell.
 Type
