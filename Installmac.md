@@ -32,7 +32,7 @@ Don't put password in the end.
 
 ### Generate the certificate
 ~~~sh
-openssl x509 -req -days 365 -in server.csr -signkey server.key -out server.crt
+openssl x509 -req -days 9999 -in server.csr -signkey server.key -out server.crt
 ~~~
 Enter the password you used at the beginning.
 
