@@ -87,7 +87,7 @@ If you can't install git or don't manage to get the files, you can [download a z
 # SQL Part
 With MAMP comes phpmyadmin. We will use this interface to do this part easily.
 
-* Go to http://localhost:8888/MAMP
+* Go to [http://localhost:8888/MAMP](http://localhost:8888/MAMP)
 * Click on the PhpMyAdmin tab
 * Click on the `Users` tab
 * Click «Add user»
@@ -107,7 +107,7 @@ Store this password somewhere, you will need it a second time during the install
 That's it for the SQL part \o/
 
 # Final step
-* Browse to : https://localhost:9999/elabftw/install and follow onscreen instructions.
+* Browse to : [https://localhost:9999/elabftw/install](https://localhost:9999/elabftw/install) and follow onscreen instructions.
 
 ENJOY ! and thanks for choosing eLabFTW, please [give me feedback](https://github.com/NicolasCARPi/elabftw/issues/new).
 
