@@ -62,6 +62,7 @@ You can now close the shell.
 With XAMPP comes phpmyadmin. We will use this interface to do this part easily.
 
 * Go to [http://localhost/phpmyadmin](http://localhost/phpmyadmin)
+
 ### 1) Create a database `elabftw`
 * Go in Databases tab and create a database `elabftw`
 
