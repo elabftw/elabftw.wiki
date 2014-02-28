@@ -2,7 +2,7 @@ Welcome to the Windows install of eLabFTW :)
 
 # Install git
 
-* [git installer direct link](http://git-scm.com/download/win)
+* [Get lastest version of git](http://git-scm.com/download/win)
 
 Be sure to select  ***Run git from the Windows Command Prompt***, or you will have to add git to your PATH manually.
 
@@ -20,9 +20,6 @@ Install it to C:\xampp (this is the default location).
 Untick the Learn more about Bitnami checkbox.
 
 Start control panel and the end of the install.
-
-# Autostart after boot
-On the XAMPP control panel, click on the red cross in the `Service` column for Apache and MySQL. This will allow autostarting them after booting Windows.
 
 # HTTPS
 HTTPS should work out of the box. Just make sure you can browse : [https://localhost](https://localhost).
@@ -58,13 +55,6 @@ So you need to :
 You can now close the shell.
 
 
-## Enable SSL, configure upload size and tell php to shut up
-* On the XAMPP control panel, click on `Config` (Apache line) and `PHP (php.ini)` (or edit C:\xampp\php\php.ini)
-* Find the line `error_reporting =  E_ALL | E_STRICT` and replace it with 
-`error_reporting =  E_ALL & ~E_NOTICE`
-* Find the line `;extension=php_openssl.dll` and remove the `;`
-* Find the line containing `upload_max_filesize` and change its value if you want to allow bigger files to be uploaded.
-* Save and close
 * Start Apache and MySQL via the xampp control panel.
 
 
@@ -73,6 +63,7 @@ With XAMPP comes phpmyadmin. We will use this interface to do this part easily.
 
 * Go to [http://localhost/phpmyadmin](http://localhost/phpmyadmin)
 ### 1) Create a database `elabftw`
+* Go in Databases tab and create a database `elabftw`
 
 ### 2) import the database structure :
 * Select the database `elabftw` you just created on the menu on the left
@@ -81,7 +72,7 @@ With XAMPP comes phpmyadmin. We will use this interface to do this part easily.
 * Click Go
 
 # Final step
-Finally, point your browser to the [install folder](https://localhost/elabftw/install) (install/) and read onscreen instructions.
+Finally, point your browser to the [install folder](https://localhost/elabftw/install) and read onscreen instructions.
 
 Use `root` as Username for accessing database, with no password.
 
