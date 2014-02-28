@@ -83,6 +83,8 @@ With XAMPP comes phpmyadmin. We will use this interface to do this part easily.
 # Final step
 Finally, point your browser to the [install folder](https://localhost/elabftw/install) (install/) and read onscreen instructions.
 
+Use `root` as Username for accessing database, with no password.
+
 # Updating
 To update, click on Shell in XAMPP control panel and do :
 ~~~ sh
