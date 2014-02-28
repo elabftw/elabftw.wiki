@@ -8,7 +8,7 @@ Be sure to select  ***Run git from the Windows Command Prompt***, or you will ha
 
 # Install xampp
 
-* [xampp installer direct link](http://www.apachefriends.org/download.php?xampp-win32-1.8.1-VC9-installer.exe)
+* [Take the latest XAMPP version](http://www.apachefriends.org/download.html)
 
 On the select components screen, select :
 * Apache
@@ -24,12 +24,8 @@ Start control panel and the end of the install.
 # Autostart after boot
 On the XAMPP control panel, click on the red cross in the `Service` column for Apache and MySQL. This will allow autostarting them after booting Windows.
 
-# Configure XAMPP with HTTPS.
-eLabFTW needs to run in HTTPS. I know it doesn't make a difference for you as you are trying to run it locally, but remember this software is designed to be installed on a server ;)
-
-So we need to enable HTTPS in Xampp. Maybe if I have time I'll do a howto. For now you'll have to follow an external one : http://robsnotebook.com/xampp-ssl-encrypt-passwords
-
-Make sure you can access https://localhost.
+# HTTPS
+HTTPS should work out of the box. Just make sure you can browse : [https://localhost](https://localhost).
 
 # Install elabftw
 On the XAMPP control panel, click on Shell.
@@ -43,7 +39,7 @@ set HTTPS_PROXY=proxy.address.com:3128
 ~~~
 ## Get the files
 ~~~
-git clone https://github.com/NicolasCARPi/elabftw.git
+git clone --depth 1 https://github.com/NicolasCARPi/elabftw.git
 ~~~
 If you get something like :
 `git is not recognized as an internal or external command, operable program or batch file`.
@@ -76,13 +72,7 @@ You can now close the shell.
 With XAMPP comes phpmyadmin. We will use this interface to do this part easily.
 
 * Go to [http://localhost/phpmyadmin](http://localhost/phpmyadmin)
-
-### 1) create a user `elabftw` with all rights on the database `elabftw`
-Click Users, and Add user.
-
-Do like this :
-
-![phpmyadmin add user](http://i.imgur.com/kE1gtT1.png)
+### 1) Create a database `elabftw`
 
 ### 2) import the database structure :
 * Select the database `elabftw` you just created on the menu on the left
@@ -91,7 +81,7 @@ Do like this :
 * Click Go
 
 # Final step
-Finally, point your browser to the [install folder](http://localhost/elabftw/install) (install/) and read onscreen instructions.
+Finally, point your browser to the [install folder](https://localhost/elabftw/install) (install/) and read onscreen instructions.
 
 # Updating
 To update, click on Shell in XAMPP control panel and do :
