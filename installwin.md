@@ -10,10 +10,9 @@ Be sure to select  ***Run git from the Windows Command Prompt***, or you will ha
 
 * [Take the latest XAMPP version](http://www.apachefriends.org/download.html)
 
-On the select components screen, select :
-* Apache
-* MySQL
-* phpMyAdmin
+On the select components screen, do like this :
+
+![Apache,MySQL,php](http://i.imgur.com/wDzdttA.png)
 
 Install it to C:\xampp (this is the default location).
 
