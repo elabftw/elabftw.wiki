@@ -40,7 +40,7 @@ _**- Why use eLabFTW ?**_
 
 _**- Is this system stable ? Can I trust my data with it ?**_
 
-Yes it is stable, but having an automated [backup strategy](wiki/backup) is mandatory in order to be sure **nothing will be lost**.
+It's still in beta, but you can already start using it. New features are added very often and they don't break what exists already. However, having an automated [backup strategy](wiki/backup) is mandatory in order to be sure **nothing will be lost**.
 
 Being able to do backups is yet another advantage over paper (you can't backup paper !).
 
