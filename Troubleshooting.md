@@ -46,23 +46,23 @@ If that doesn't work, [google your way out of it](https://www.google.fr/search?q
 If eLabFTW couldn't create an _uploads_ folder, that's because the httpd user (www-data on Debian/Ubuntu) didn't have the necessary rights. To fix it do this in the terminal :
 
 ~~~ sh
-$ cd /path/to/elabftw
-$ mkdir -p uploads/{export,tmp}
-$ chmod -R 777 uploads
+cd /path/to/elabftw
+mkdir -p uploads/{export,tmp}
+chmod -R 777 uploads
 ~~~
 
 ## The `openssl` extension is not loaded
 First check that it is installed :
 
 ~~~sh
-$ sudo apt-get install php5-openssl
+sudo apt-get install php5-openssl
 ~~~
 Depending on your distribution you might need to enable this extension by editing your main php.ini file. It's probably located in `/etc/php/php.ini` or `/etc/php5/apache2/php.ini`. Uncomment the line `extension=openssl.so` (remove the ; at the beginning).
 
 Now reload the Apache server :
 
 ~~~sh
-$ sudo service apache2 reload
+sudo service apache2 reload
 ~~~
 
 ## The `gd` extension is not loaded
@@ -85,7 +85,7 @@ You need to copy the file admin/config-example.php to admin/config.php and edit 
 This is because the script might take too long to execute and php is cutting it.
 To solve this, edit the file /etc/php5/apache2/php.ini and increase the value of max_execution_time and max_input_time.
 Then restart your server :
-`$ sudo service apache2 restart`
+`sudo service apache2 restart`
 
 ## I don't see any thumbnails on the uploaded images
 
