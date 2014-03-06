@@ -54,6 +54,7 @@ With XAMPP comes phpmyadmin. We will use this interface to do this part easily.
 * Click on the Databases tab (1)
 * Create a database named `elabftw` (2 and 3)
 * Click on the database on the right (4)
+![phpmyadminXAMPP](http://i.imgur.com/WtNgQeR.png)
 * Click the Import tab
 * Browse to /Applications/XAMPP/htdocs/elabftw/install/elabftw.sql
 * Click Go
