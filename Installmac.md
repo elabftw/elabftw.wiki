@@ -38,6 +38,15 @@ If you still cannot connect, tell git your proxy :
 git config --global http.proxy http://proxy.example.com:8080
 ~~~
 
+## Fixing stuff to avoid future errors :
+~~~sh
+cd elabftw
+chmod 777 admin
+mkdir -p uploads/{export,tmp}
+chmod -R 777 uploads
+~~~
+
+
 If you can't install git or don't manage to get the files, you can [download a zip archive](https://github.com/NicolasCARPi/elabftw/archive/master.zip). But it's better to use git, it will allow easier updates.
 
 # SQL Part
