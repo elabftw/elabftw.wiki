@@ -11,14 +11,14 @@ We need git to get the files and keep the installation updated. You have several
 ## Install XAMPP
 Download and install '''XAMPP for Apple''' on [this page](http://www.apachefriends.org/download.html). Take the latest version (1.8.3 with php 5.5.9 at the time of writing).
 
-Now that it's downloaded, double click it and open the installer. You can untick the XAMPP Developer Files and Learn more about Bitname checkboxes.
+Now that it's downloaded, double click it and open the installer. You can untick the XAMPP Developer Files and Learn more about Bitnami checkboxes.
 
 Once it's installed, you can start XAMPP. On the application manager (/Applications/XAMPP/manager-osx.app) :
-* go to the tab '''Manage Servers'''
-* select MySQL Database
-* click Start
+* Go to the tab '''Manage Servers'''
+* Select MySQL Database
+* Click Start
 
-Test that everything is working by going to https://localhost/. You should see a warning that the certificate is not signed and cannot be trusted, which is normal.
+Test that everything is working by going to [https://localhost](https://localhost). You should see a warning that the certificate is not signed and cannot be trusted, which is normal.
 
 # Get latest stable version via git :
 Open the application Terminal (in /Applications/Utilities) and enter these commands :
@@ -73,3 +73,5 @@ cd /Applications/XAMPP/htdocs/elabftw
 git pull
 php update.php
 ~~~
+
+You should update often as new features and bugfixes are added every almost every week !
