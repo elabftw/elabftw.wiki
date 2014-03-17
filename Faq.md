@@ -29,7 +29,7 @@ _**- Why use eLabFTW ?**_
 * You can duplicate experiments in one click
 * There is advanced search capabilities
 * The tagging system allows you to keep track of family of experiments
-* Experiments can have status like Running, Success, Need to be redone or Fail with color codes
+* Experiments can have color coded statuses (that you can edit at will) 
 * You can link an experiment with an item from the database to retrieve in a click the plasmid/sirna/antibody/chemical you used
 * And it works the other way around, you can find all experiments done with a particular item from the database !
 * There is a locking mechanism preventing further edition
@@ -53,9 +53,11 @@ The MySQL database can be installed on a encrypted drive. And backup can be encr
 
 Also, as you need an account to access the data, no external individual can see your data !
 
+Finally, eLabFTW works fully in HTTPS for added security.
+
 _**- Is eLabFTW still maintained ?**_
 
-As of today, (september 2013) I'm still actively working on it. Improvements are coming in a steady flow. There are good chances that I will continue to do so for a few years. In the unlikely event I'm not able to work on it anymore, anyone can continue the work, as the source code is available and well commented.
+As of today, (March 2014) I'm still actively working on it. Improvements are coming in a steady flow. There are good chances that I will continue to do so for a few years. In the unlikely event I'm not able to work on it anymore, anyone can continue the work, as the source code is available and well commented.
 
 _**-Can I try it before I install it ?**_
 
