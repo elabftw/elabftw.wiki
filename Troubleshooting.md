@@ -88,7 +88,6 @@ Then restart your server :
 `sudo service apache2 restart`
 
 ## I don't see any thumbnails on the uploaded images
-
 That's because the gd extension of php isn't activated (deactivated by default on ArchLinux server)
 You need to uncomment ;extension=gd.so in /etc/php.ini and install the package php-gd.
 
@@ -98,11 +97,5 @@ Use a recent browser, like Firefox or Chrome.
 ## You need to install curl extension for php
 To install it under ubuntu/debian : sudo apt-get install php5-curl.
 
-## Proxy setting not present
-
-You need to add the line `define('PROXY', 'proxy.example.com:3128');` in your admin/config.php file. You can look at the file `admin/config.php-EXAMPLE` to see how it's done.
-If you are behind a proxy add something like : `define('PROXY', 'proxy.example.com:3128');`, if not, just add `define('PROXY', '');`. This will allow eLabFTW to check for updates.
-
-
 ## Couldn't connect to github to check for updates
-This probably means your proxy setting isn't good. Check in admin/config.php file for the `define('PROXY', '');` line and complete it.
+This probably means your proxy setting isn't good. Check in the admin panel for the proxy setting and complete it.
