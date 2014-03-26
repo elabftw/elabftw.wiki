@@ -35,6 +35,7 @@ _**- Why use eLabFTW ?**_
 * There is a locking mechanism preventing further edition
 * You can prevent users from deleting experiments
 * You can comment on an experiment (if it's not your experiment)
+* You can import your old database stored in an excel file
 * and much more…
 
 
@@ -58,6 +59,10 @@ Finally, eLabFTW works fully in HTTPS for added security.
 _**- Is eLabFTW still maintained ?**_
 
 As of today, (March 2014) I'm still actively working on it. Improvements are coming in a steady flow. There are good chances that I will continue to do so for a few years. In the unlikely event I'm not able to work on it anymore, anyone can continue the work, as the source code is available and well commented.
+
+_**- Will I be able to import my plasmids/antibodies/whatever in the databse from a Excel file ?**_
+
+Yes, in the admin panel, click on the Import CSV link and follow instructions :)
 
 _**-Can I try it before I install it ?**_
 
