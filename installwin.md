@@ -1,5 +1,7 @@
 Welcome to the Windows install of eLabFTW :)
 
+Make sure to READ every line. It will save you some time.
+
 # Install git
 
 * [Get lastest version of git](http://git-scm.com/download/win)
