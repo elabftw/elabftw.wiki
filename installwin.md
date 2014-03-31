@@ -41,7 +41,7 @@ git clone --depth 1 https://github.com/NicolasCARPi/elabftw.git
 ~~~
 If you get something like :
 `git is not recognized as an internal or external command, operable program or batch file`.
-It's because the `git` binary is not in your PATH (it means Windows can't find it).
+It's because the `git` binary is not in your PATH (it means Windows can't find it, and it also means you didn't read properly the instructions given in the beginning).
 So you need to :
 * Right-Click on My Computer
 * Click Advanced System Settings link from the left side column
@@ -52,6 +52,7 @@ So you need to :
 ~~~sh
 ;C:\Program Files (x86)\Git\bin;C:\Program Files (x86)\Git\cmd
 ~~~
+You can also call it directly with the full path of the executable.
 
 You can now close the shell.
 
