@@ -10,7 +10,9 @@ But more importantly, you cannot trust your data with something that acts like a
 
 _**- What about patents and intellectual property ?**_
 
-I'm currently working on implementing things the right way, with the help of Intellectual Property diplomed persons.
+If you want to have rock solid certification/timestamping of your experiments, you can timestamp an export of your database with the service provided by surety.com. It will cost you around $200/year. If you do that, you can be sure that you will be able to provide proof that at this time, this experiment was done.
+
+This has been validated by intellectual property diplomed people.
 
 _**- Why use eLabFTW ?**_
 
