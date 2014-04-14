@@ -79,8 +79,7 @@ It means that it ran out of memory trying to make a thumbnail of your uploaded i
 ## I can't upload a file bigger than 2 Mb
 Edit the file php.ini and change the value of upload_max_filezize to something bigger, example :
 
-
- upload_max_filesize = 128M
+`upload_max_filesize = 128M`
 
 
 ## Problem with the config file
