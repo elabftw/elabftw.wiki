@@ -76,6 +76,13 @@ If you're under MAMP, check the file `/Applications/MAMP/logs/php_error.log`. If
 
 It means that it ran out of memory trying to make a thumbnail of your uploaded image. To fix that edit the file php.ini, search for `memory_limit` and change 8M in 128M or more.
 
+## I can't upload a file bigger than 2 Mb
+Edit the file php.ini and change the value of upload_max_filezize to something bigger, example :
+
+
+ upload_max_filesize = 128M
+
+
 ## Problem with the config file
 
 You need to copy the file admin/config-example.php to admin/config.php and edit it.
