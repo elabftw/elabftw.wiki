@@ -81,6 +81,9 @@ Edit the file php.ini and change the value of upload_max_filesize to something b
 
 `upload_max_filesize = 128M`
 
+It can also help to increase the varible max_input_vars : 
+
+`max_input_vars=9999`
 
 ## Problem with the config file
 
