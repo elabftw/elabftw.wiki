@@ -111,4 +111,4 @@ The operating system of the server can be any, but GNU/Linux or FreeBSD is recom
 The server software can be any (nginx, apache, cherokee, lighttpd, …). The developpement is made with Apache.
 
 **Requirements for the client :**
-- Any operatinog system with any browser (latest version). Internet Explorer is not recommended for obvious reasons.
+- Any operating system with any browser (latest version). Internet Explorer is not recommended for obvious reasons.
