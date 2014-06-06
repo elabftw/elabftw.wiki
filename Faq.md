@@ -101,7 +101,7 @@ _**-What are the technical specifications ?**_
 
 eLabFTW is a server software that should be installed on a server.
 
-**Requirements for the server : **
+**Requirements for the server :**
 - PHP version > 5.3
 - MySQL version > 5
 - HTTPS enabled
@@ -110,5 +110,5 @@ eLabFTW is a server software that should be installed on a server.
 The operating system of the server can be any, but GNU/Linux or FreeBSD is recommended for obvious reasons.
 The server software can be any (nginx, apache, cherokee, lighttpd, …). The developpement is made with Apache.
 
-**Requirements for the client : **
+**Requirements for the client :**
 - Any operatinog system with any browser (latest version). Internet Explorer is not recommended for obvious reasons.
