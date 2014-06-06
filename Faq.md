@@ -98,6 +98,7 @@ eLabFTW tries to comply to the following standards :
 * [FISMA](http://en.wikipedia.org/wiki/Federal_Information_Security_Management_Act_of_2002#Compliance_framework_defined_by_FISMA_and_supporting_standards)
 
 _**-What are the technical specifications ?**_
+
 eLabFTW is a server software that should be installed on a server.
 
 **Requirements for the server : **
