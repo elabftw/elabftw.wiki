@@ -1,8 +1,9 @@
 This guide assumes you want to install eLabFTW locally for your personnal use (not shared with other team members). As eLabFTW is designed with a client <=> server architecture in mind, we'll need to install a server on your computer. Don't worry though, it's easy :)
 
 # Installing GIT
-We need git to get the files and keep the installation updated. You have several ways to install git on Mac OS X :
-* The recommanded way : [Git installers for OS X](http://sourceforge.net/projects/git-osx-installer/files/git-1.9.0-intel-universal-snow-leopard.dmg/download) Works for 10.6, 10.7, 10.8 and 10.9
+
+We need git to get the files and keep the installation updated. Depending on your OS version (10.6, 10.7, etc…) you might not want to take the latest version. For 10.6 (snow leopard) you should take [version 1.7.12.3](https://code.google.com/p/git-osx-installer/downloads/detail?name=git-1.7.12.3-intel-universal-snow-leopard.dmg). You have several ways to install git on Mac OS X :
+* The recommanded way : [Git installers for OS X](http://sourceforge.net/projects/git-osx-installer/files/git-1.9.0-intel-universal-snow-leopard.dmg/download) Works for 10.7, 10.8 and 10.9
 * _via_ [MacPorts](https://www.google.fr/search?q=install+git+macports)
 * _via_ [Fink](https://www.google.fr/search?q=install+git+fink)
 * _via_ [Homebrew](https://www.google.fr/search?q=homebrew+install+git)
