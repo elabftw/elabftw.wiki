@@ -23,7 +23,7 @@ Untick the Learn more about Bitnami checkbox.
 Start control panel and the end of the install.
 
 # HTTPS
-HTTPS should work out of the box. Just make sure you can browse : [https://localhost](https://localhost).
+HTTPS should work out of the box. Just make sure you can browse : [https://localhost](https://localhost). It is normal to have a warning about a bad certificate.
 
 # Install elabftw
 On the XAMPP control panel, click on Shell.
