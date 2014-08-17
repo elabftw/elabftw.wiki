@@ -10,7 +10,7 @@ But more importantly, you cannot trust your data with something that acts like a
 
 _**- What about patents and intellectual property ?**_
 
-eLabFTW allows rock solid timestaping of your experiments, you can timestamp a pdf export with the service provided by [Universign](https://www.universign.eu/en/timestamp/).
+eLabFTW allows rock solid timestamping of your experiments, you can timestamp a pdf export with the service provided by [Universign](https://www.universign.eu/en/timestamp/).
 From their website :
 > Universign is one of the few French Timestamp Experts that is certified RGS (French General Security Specifications) and compliant with European standard ETSI TS 102 023. These certifications imply that any document timestamped by our service constitutes strong legal proof.
 
