@@ -18,17 +18,19 @@ The timestamp system is integrated to eLabFTW and you are just one click away fr
 
 _**- Why use eLabFTW ?**_
 
-* It's free and open source software
+* **It's free and open source software**
 * It improves the value of your experiments by allowing you to keep a good track of it
 * It makes searching your data as easy as a google search
 * Everything can be organized in your lab
 * It makes it easy to share information between co-workers or collaborators
-* It is simple to install and keep up to date
-* It works for Windows, Mac OS X, Linux, BSD, Solaris, _etc…_
+* It is simple to install and to keep up to date
+* **It works for Windows, Mac OS X, Linux, BSD, Solaris, _etc…_**
 * Protected access with login/password (password is very securely stored as salted SHA-256 sum
 * It can be used by multiple users at the same time
+* **It can be used by multiple teams**
 * You can have templates for experiments you do often
-* You can export an experiment as a PDF
+* **You can export an experiment as a PDF**
+* **You can timestamp an experiment so it is legally strong**
 * You can export one or several experiments as a ZIP archive
 * You can duplicate experiments in one click
 * There is advanced search capabilities
@@ -62,7 +64,7 @@ Finally, eLabFTW works fully in HTTPS for added security.
 
 _**- Is eLabFTW still maintained ?**_
 
-As of today, (March 2014) I'm still actively working on it. Improvements are coming in a steady flow. There are good chances that I will continue to do so for a few years. In the unlikely event I'm not able to work on it anymore, anyone can continue the work, as the source code is available and well commented.
+As of today, (August 2014) I'm still actively working on it. Improvements are coming in a steady flow. There are good chances that I will continue to do so for a few years. In the unlikely event I'm not able to work on it anymore, anyone can continue the work, as the source code is available and well commented.
 
 _**- Will I be able to import my plasmids/antibodies/whatever in the databse from a Excel file ?**_
 
