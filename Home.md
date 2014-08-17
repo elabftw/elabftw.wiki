@@ -4,6 +4,8 @@ The main website is here http://www.elabftw.net.
 
 * [How to install eLabFTW](https://github.com/NicolasCARPi/elabftw#readme)
 
+* [Finalizing install](wiki/finalizing)
+
 * [Troubleshooting problems](wiki/Troubleshooting)
 
 * [Frequently Asked Questions](wiki/FAQ)
