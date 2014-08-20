@@ -25,7 +25,7 @@ _**- Why use eLabFTW ?**_
 * It makes it easy to share information between co-workers or collaborators
 * It is simple to install and to keep up to date
 * **It works for Windows, Mac OS X, Linux, BSD, Solaris, _etc…_**
-* Protected access with login/password (password is very securely stored as salted SHA-256 sum
+* Protected access with login/password (password is very securely stored as salted SHA-512 sum
 * It can be used by multiple users at the same time
 * **It can be used by multiple teams**
 * You can have templates for experiments you do often
