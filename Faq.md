@@ -42,7 +42,7 @@ _**- Why use eLabFTW ?**_
 * You can prevent users from deleting experiments
 * You can comment on an experiment (if it's not your experiment)
 * You can import your old database stored in an excel file
-* and much more…
+* [and much more…](https://github.com/NicolasCARPi/elabftw/blob/master/FEATURES)
 
 
 _**- Is this system stable ? Can I trust my data with it ?**_
