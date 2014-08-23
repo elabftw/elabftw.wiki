@@ -62,7 +62,7 @@ With XAMPP comes phpmyadmin. We will use this interface to do this part easily.
 That's it for the SQL part \o/
 
 # Final step
-* Browse to : [https://localhost/elabftw/install](https://localhost/elabftw/install) and follow onscreen instructions. **There is no password for the mysql user root.** So just click Test Mysql connection.
+* Browse to : [https://localhost/elabftw/install](https://localhost/elabftw/install) and follow onscreen instructions. **There is no password for the mysql user root.** So put root as mysql username and click Test Mysql connection.
 
 ENJOY ! and thanks for choosing eLabFTW, please [give me feedback](https://github.com/NicolasCARPi/elabftw/issues/new).
 
