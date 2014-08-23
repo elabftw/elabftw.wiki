@@ -10,11 +10,11 @@ We need git to get the files and keep the installation updated. Depending on you
 
 # Installing a server
 ## Install XAMPP
-Download and install '''XAMPP for Apple''' on [this page](http://www.apachefriends.org/download.html). Take the latest version (1.8.3 with php 5.5.9 at the time of writing).
+Download '''XAMPP for OS X''' on [this page](http://www.apachefriends.org/download.html). Take the latest version (1.8.3 with php 5.5.9 at the time of writing).
 
 Now that it's downloaded, double click it and open the installer. You can untick the XAMPP Developer Files and Learn more about Bitnami checkboxes.
 
-Once it's installed, you can start XAMPP. On the application manager (/Applications/XAMPP/manager-osx.app) :
+Once it's installed, you let it start XAMPP. On the application manager (/Applications/XAMPP/manager-osx.app) :
 * Go to the tab '''Manage Servers'''
 * Select MySQL Database
 * Click Start
@@ -43,9 +43,8 @@ If you can't install git or don't manage to get the files, you can [download a z
 ### Fixing stuff to avoid future errors :
 ~~~sh
 cd elabftw
-chmod 777 admin
 mkdir -p uploads/{export,tmp}
-chmod -R 777 uploads
+chmod -R 777 .
 ~~~
 
 # SQL Part
@@ -63,7 +62,7 @@ With XAMPP comes phpmyadmin. We will use this interface to do this part easily.
 That's it for the SQL part \o/
 
 # Final step
-* Browse to : [https://localhost/elabftw/install](https://localhost/elabftw/install) and follow onscreen instructions.
+* Browse to : [https://localhost/elabftw/install](https://localhost/elabftw/install) and follow onscreen instructions. **There is no password for the mysql user root.** So just click Test Mysql connection.
 
 ENJOY ! and thanks for choosing eLabFTW, please [give me feedback](https://github.com/NicolasCARPi/elabftw/issues/new).
 
