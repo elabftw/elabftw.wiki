@@ -14,7 +14,7 @@ The main website is here http://www.elabftw.net.
 
 * [Full tutorial to get a server with a wiki and eLabFTW for your lab](wiki/raspberrypi)
 
-* [Install eLabFTW on a DigitalOcean.com's drop](wiki/drop)
+* [Install eLabFTW on a DigitalOcean.com's drop](https://github.com/NicolasCARPi/drop-elabftw#how-to-use)
 
 * [Security considerations](wiki/security)
 
