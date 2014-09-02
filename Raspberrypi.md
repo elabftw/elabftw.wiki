@@ -1,5 +1,6 @@
 This page will guide you to install a server on a Raspberry Pi with a wiki and eLabFTW for managing your experiments and database (plasmids, chemicals, crystals, _etc…_).
 
+
 # Getting a Raspberry Pi
 For about 50€ you can have your own server !
 
@@ -149,7 +150,7 @@ One other thing you might want to do is install zsh and replace bash.
 sudo apt-get install apache2 mysql-server mysql-client php5 libapache2-mod-php5 php5-mysql phpmyadmin php5-xcache
 ~~~
 * Apache is the server (that will server webpages requested by a browser)
-* MySQL is the database (where you store data)
+* MySQL is the database (where you store data) **IMPORTANT** you need at least version 5.6 of MySQL or version 10.0 of MariaDB. For raspberry pi, you need to compile MySQL 5.6 from source as there is no package available in the repos. It's a pain, but it's doable. The [drop install](https://github.com/NicolasCARPi/drop-elabftw) is now the easiest method
 * PHP is a server-side language allowing you to grab data from MySQL
 * PHPMyAdmin is a friendly interface for MySQL administration
 * XCache is to make php go faster (by caching bytecode).
