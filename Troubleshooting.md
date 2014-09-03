@@ -2,6 +2,13 @@ Everything is described in the [README](https://github.com/NicolasCARPi/elabftw/
 
 However, if you still have troubles having everything running properly, read ahead.
 
+## SQL error during update
+If you have : 
+~~~sh
+General error: 1293 Incorrect table definition; there can be only one TIMESTAMP column with CURRENT_TIMPESTAMP in DEFAULT or ON UPDATE clause
+~~~
+It means you are using MySQL 5.5 and you need to upgrade to at least version 5.6 (or MariaDB 10.0). If you are on a Raspberry Pi, you need to compile it from source as there is no packgage available.
+
 ## Switch to HTTPS
 For security reasons, it is now mandatory to use eLabFTW entirely through SSL.
 There are numerous documentation around the web to [enable SSL with Apache](https://httpd.apache.org/docs/current/ssl/ssl_howto.html). Here is a quick howto for Debian/Ubuntu/Raspbian users :
