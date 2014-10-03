@@ -1,0 +1,1 @@
+Have a question? [Open a GitHub issue](https://github.com/NicolasCARPi/elabftw/issues/new)!
