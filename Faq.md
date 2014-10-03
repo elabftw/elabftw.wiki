@@ -66,7 +66,7 @@ _**- Is eLabFTW still maintained ?**_
 
 As of today, (August 2014) I'm still actively working on it. Improvements are coming in a steady flow. There are good chances that I will continue to do so for a few years. In the unlikely event I'm not able to work on it anymore, anyone can continue the work, as the source code is available and well commented.
 
-_**- Will I be able to import my plasmids/antibodies/whatever in the databse from a Excel file ?**_
+_**- Will I be able to import my plasmids/antibodies/whatever in the database from a Excel file ?**_
 
 Yes, in the admin panel, click on the Import CSV link and follow instructions :)
 
