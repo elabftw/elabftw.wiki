@@ -21,3 +21,8 @@ Use a formal language, but some touch of humor is welcome :)
 
 Then email me the result, or send a pull request !
 
+# Contributing to the code
+
+Look at the [list of open issues](https://github.com/NicolasCARPi/elabftw/issues) and try to solve some :)
+You can also suggest things, like code refactoring, or better ways to implement actions.
+
