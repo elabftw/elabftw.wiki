@@ -2,7 +2,7 @@
 You need to provide a valid SMTP configuration for the app to be able to send emails. It is used for password reset and for telling an admin a new user needs validation.
 Go to the Sysadmin panel (`elabftw/sysconfig.php`) and add the requested infos.
 
-If you don't know what to do, register a new email address with gmail, and enter these informations.
+If you don't know what to do, register a new account on mandrill.com or mailgun.com. They will give you all you need :)
 
 # Setting up the teams
 The Sysadmin panel (`elabftw/sysconfig.php`) allows you to add another team to your install.
