@@ -65,14 +65,8 @@ With XAMPP comes phpmyadmin. We will use this interface to do this part easily.
 
 * Go to [http://localhost/phpmyadmin](http://localhost/phpmyadmin)
 
-### 1) Create a database `elabftw`
+### Create a database `elabftw`
 * Go in Databases tab and create a database `elabftw`
-
-### 2) import the database structure :
-* Select the database `elabftw` you just created on the menu on the left
-* Click the Import tab
-* Select the file C:\xampp\htdocs\elabftw\install\elabftw.sql
-* Click Go
 
 # Final step
 Finally, point your browser to the [install folder](https://localhost/elabftw/install) and read onscreen instructions.
