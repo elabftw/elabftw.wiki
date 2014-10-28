@@ -7,17 +7,13 @@ Do you know several languages ? Are you willing to help localize eLabFTW ? You'r
 ## Languages 100% translated
 * en-GB
 * fr-FR
-* es-ES
 * pt-BR
+* zh-CN
 
 ## How to translate ?
-* Grab this file : [lang/en-GB.php](https://raw.githubusercontent.com/NicolasCARPi/elabftw/next/lang/en-GB.php).
-* Use a text editor with syntax highlighting (you can try [Atom](https://atom.io/)).
-* Copy the file to the new locale you want to translate to. ([list of possible values](http://www.benhallbenhall.com/2013/11/locale-codes-text-php-array-json-array/))
-* To translate to the swahili spoken in Kenya, you would copy the file to sw-KE.php
-* Now the fun begins, open the file and edit the last part of each line (not the text in CAPITAL LETTERS).
+* I'm in the process of redoing the stuff. Stay tuned.
 
-Use a formal language, but some touch of humor is welcome :)
+
 
 Then email me the result, or send a pull request !
 
