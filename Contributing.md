@@ -11,7 +11,9 @@ Do you know several languages ? Are you willing to help localize eLabFTW ? You'r
 * zh-CN
 
 ## How to translate ?
-* I'm in the process of redoing the stuff. Stay tuned.
+* Follow this link :
+https://poeditor.com/join/project?hash=aeeef61cdad663825bfe49bb7cbccb30
+* I need to write the doc for the following steps.
 
 
 
