@@ -13,3 +13,19 @@ Since version 0.10.2 it is possible to timestamp an experiment with an [Universi
 Go to the Sysadmin panel (`elabftw/sysconfig.php`) and add a login (email address) and a password.
 
 You will then be able to timestamp experiments.
+
+# Using other languages
+eLabFTW uses [gettext](https://en.wikipedia.org/wiki/Gettext) to translate text. This means that you need to have the associated locales on the server.
+To see what locale you have : 
+
+~~~
+locale -a
+~~~
+
+To add a locale, edit the file `/etc/locale.gen` and uncomment (remove the #) the locales you want.
+See [this page](https://github.com/NicolasCARPi/elabftw/wiki/Contributing#languages-100-translated) to see a list of languages supported by eLabFTW.
+Then do 
+
+~~~
+sudo locale-gen
+~~~
