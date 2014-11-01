@@ -5,10 +5,10 @@ eLabFTW is an open source project. This means that YOU can help make it better !
 Do you know several languages ? Are you willing to help localize eLabFTW ? You're in the right place.
 
 ## Languages 100% translated
-* en-GB
-* fr-FR
-* pt-BR
-* zh-CN
+* British English : en_GB.UTF8
+* French : fr_FR.UTF8
+* Brazilian Portuguese : pt_BR.UTF8
+* Simplified Chinese : zh_CN.UTF8
 
 ## How to translate ?
 * Follow this link :
