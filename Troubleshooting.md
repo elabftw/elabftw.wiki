@@ -73,7 +73,7 @@ sudo service apache2 reload
 ~~~
 
 ## The `gd` extension is not loaded
-Read the paragraph above and replace `openssl` by `gd`.
+Read the paragraph above and replace `openssl` by `gd`. (or `gettext` if it's gettext you're missing)
 
 
 ## I'm uploading a file but it doesn't appear
