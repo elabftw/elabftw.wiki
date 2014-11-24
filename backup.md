@@ -35,7 +35,7 @@ tar czf www.tar.gz -C /var/ www
 scp -q www.tar.gz user@192.168.0.3:.backups/www/www-$date.tar.gz && rm www.tar.gz
 
 ~~~
-If you don't remember your SQL password, look in the file `elabftw/admin/config.ini` !
+If you don't remember your SQL password, look in the file `elabftw/config.php` !
 
 
 # Making it automatic using cron
