@@ -29,3 +29,5 @@ Then do
 ~~~
 sudo locale-gen
 ~~~
+
+# Setting up backup
