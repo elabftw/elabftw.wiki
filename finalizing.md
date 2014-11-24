@@ -31,3 +31,4 @@ sudo locale-gen
 ~~~
 
 # Setting up backup
+See [the backup page](https://github.com/NicolasCARPi/elabftw/wiki/backup).
