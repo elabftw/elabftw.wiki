@@ -18,6 +18,8 @@ The main website is here http://www.elabftw.net.
 
 * [Install eLabFTW on a DigitalOcean.com's drop](https://github.com/NicolasCARPi/drop-elabftw#how-to-use)
 
+* [Install eLabFTW in Docker](wiki/Install-eLabFTW-in-a-docker-container)
+
 * [Security considerations](wiki/security)
 
 If you have a question, a suggestion or if you found a bug, please open a ticket [here](https://github.com/NicolasCARPi/elabftw/issues/new) (requires a Github.com account).
