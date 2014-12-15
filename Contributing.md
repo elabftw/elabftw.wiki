@@ -6,8 +6,11 @@ Do you know several languages ? Are you willing to help localize eLabFTW ? You'r
 
 ## Languages 100% translated
 * British English : en_GB.UTF8
+* Catalan : ca_ES.UTF8
 * German : de_DE.UTF8
 * French : fr_FR.UTF8
+* Italian : it_IT.UTF8
+* Spanish : es_ES.UTF8
 * Brazilian Portuguese : pt_BR.UTF8
 * Simplified Chinese : zh_CN.UTF8
 
