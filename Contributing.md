@@ -17,7 +17,7 @@ https://poeditor.com/join/project?hash=aeeef61cdad663825bfe49bb7cbccb30
 * Select elabftw
 * Add a language (or select an existing one)
 * Start translating
-* Ignore things like <strong>, <br>, %s, %d and keep the ponctuation like it was!
+* Ignore things like `<strong>, <br>, %s, %d` and keep the ponctuation like it was!
 
 Then email me the result, or send a pull request.
 
