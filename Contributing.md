@@ -15,10 +15,11 @@ Do you know several languages ? Are you willing to help localize eLabFTW ? You'r
 * Follow this link :
 https://poeditor.com/join/project?hash=aeeef61cdad663825bfe49bb7cbccb30
 * Select elabftw
-* Add a language
+* Add a language (or select an existing one)
 * Start translating
+* Ignore things like <strong>, <br>, %s, %d and keep the ponctuation like it was!
 
-Then email me the result, or send a pull request !
+Then email me the result, or send a pull request.
 
 # Contributing to the code
 
