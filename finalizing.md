@@ -37,4 +37,4 @@ See [the backup page](https://github.com/NicolasCARPi/elabftw/wiki/backup).
 By default the amount of memory a script (page loading) can take is quite low compared to how much memory any modern computer has. It is a good idea to increase this value in order to prevent future errors (when you try to export a lot of experiments for instance).
 
 Edit the file `/etc/php/php.ini` or any file called php.ini somewhere on your filesystem. Try `sudo updatedb;locate php.ini`. For XAMPP install, it is in the config folder of XAMPP.
-Now that you have located the file and opened it in a text editor, search for `memory_limit` and increase it to what you wish. [Official documentation on memory_limit](http://php.net/manual/en/ini.core.php#ini.memory-limit)
+Now that you have located the file and opened it in a text editor, search for `memory_limit` and increase it to what you wish. [Official documentation on memory_limit](http://php.net/manual/en/ini.core.php#ini.memory-limit).
