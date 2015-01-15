@@ -50,13 +50,36 @@ If that doesn't work, [google your way out of it](https://www.google.fr/search?q
 
 ##  Failed creating _uploads/_ directory :
 
-If eLabFTW couldn't create an _uploads_ folder, that's because the httpd user (www-data on Debian/Ubuntu) didn't have the necessary rights. To fix it do this in the terminal :
+If eLabFTW couldn't create an _uploads_ folder, that's because the httpd user (www-data on Debian/Ubuntu) didn't have the necessary rights. To fix it you need to : 
+
+1. Find what is the user/group of the web server. There is a good chance that it is www-data. But it might also be something else. To check it you can try something like : 
+
+~~~
+ps -ef | grep nginx
+OR
+ps -ef | grep apache
+OR
+ps -ef | grep httpd
+~~~
+What you want will be in the first column. Possible values are infinite, but it is generally www-data, http, httpdusr, or things like that.
+
+Now that you know the user/group of the webserver, you can do that : (example is shown with www-data, but adapt to your need)
 
 ~~~ sh
 cd /path/to/elabftw
 mkdir -p uploads/{export,tmp}
-chmod -R 777 uploads
+chown -R www-data:www-data uploads
+chmod -R 755 .
+chmod 640 config.php
 ~~~
+
+The last line is to keep your config file secure.
+If you have problems updating (git pull is failing because of permissions), read more about GNU/Linux permissions and groups. For instance, you can add your user to the www-data group!
+
+~~~
+usermod -a -G www-data `whoami`
+~~~
+
 
 ## The `openssl` extension is not loaded
 First check that it is installed :
