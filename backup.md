@@ -50,3 +50,23 @@ Add this line at the bottom :
 00 04 * * * sh /path/to/script.sh
 
 This will run the script everyday at 4 am.
+
+# How to restore a backup
+
+* Get a fresh elabftw folder, make the required directories, copy the config file
+
+~~~
+git clone --depth 1 https://github.com/NicolasCARPi/elabftw
+mkdir -p elabftw/uploads/{tmp,export}
+chmod -R 777 elabftw/uploads
+cp -r /path/to/backup/uploads elabftw/
+cp /path/to/backup/config.php elabftw/
+~~~
+
+* Now import your SQL database back
+
+You can use phpmyadmin, create a new database and import your .sql backup, or use the command line : 
+
+~~~
+mysql -uroot -p elabftw < /path/to/backup/elabftw.sql
+~~~
