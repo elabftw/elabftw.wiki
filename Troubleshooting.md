@@ -70,7 +70,7 @@ cd /path/to/elabftw
 mkdir -p uploads/{export,tmp}
 chown -R www-data:www-data uploads
 chmod -R 755 .
-chmod 640 config.php
+chmod 644 config.php
 ~~~
 
 The last line is to keep your config file secure.
