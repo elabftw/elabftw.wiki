@@ -73,7 +73,8 @@ chmod -R 755 .
 chmod 644 config.php
 ~~~
 
-The last line is to keep your config file secure.
+The last line is to keep your config file secure. It might fail because the file is not there yet. Finish the install and do it after then.
+
 If you have problems updating (git pull is failing because of permissions), read more about GNU/Linux permissions and groups. For instance, you can add your user to the www-data group!
 
 ~~~
