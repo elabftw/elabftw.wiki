@@ -38,3 +38,15 @@ By default the amount of memory a script (page loading) can take is quite low co
 
 Edit the file `/etc/php/php.ini` or any file called php.ini somewhere on your filesystem. Try `sudo updatedb;locate php.ini`. For XAMPP install, it is in the config folder of XAMPP.
 Now that you have located the file and opened it in a text editor, search for `memory_limit` and increase it to what you wish. [Official documentation on memory_limit](http://php.net/manual/en/ini.core.php#ini.memory-limit).
+
+# Updating
+To update, cd in the `elabftw` folder and do :
+~~~ sh
+$ git pull
+~~~
+
+Or get the latest zip archive and overwrite all the files.
+
+Once the new files are here, you need to update the database : visit `/update.php` in your browser.
+
+![bad time](http://i.imgur.com/aUzNvIg.jpg)
