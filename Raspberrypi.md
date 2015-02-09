@@ -4,6 +4,9 @@ This page will guide you to install a server on a Raspberry Pi with a wiki and e
 # Getting a Raspberry Pi
 For about 50€ you can have your own server !
 
+**EDIT : UPDATE 2015 :** there is now the raspberry 2, maybe you should buy this one instead!
+
+
 Here are the references to buy it on Radiospares.com :
 
 * Raspberry Pi Type B 512 Mo (the server itself)
