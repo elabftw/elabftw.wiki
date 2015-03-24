@@ -2,6 +2,23 @@ Everything is described in the [README](https://github.com/elabftw/elabftw/blob/
 
 However, if you still have troubles having everything running properly, read ahead.
 
+## Add the secret key
+Starting from version 1.1.1 there is a secret key present in the config file. If you have restrictive permissions on it, the webserver won't be able to add it when you run the update.php script. To fix this issue, the simplest way is to : 
+
+~~~
+chmod a+w config.php
+~~~
+
+Then run the /update.php script again. And bring back good permissions afterwards : 
+
+~~~
+chmod 400 config.php
+~~~
+
+You might need to use sudo to achieve these commands.
+
+Alternatively, you can add yourself the secret key into the file, see [the example](https://github.com/elabftw/elabftw/blob/master/doc/config.php-EXAMPLE).
+
 ## Switch to HTTPS
 For security reasons, it is now mandatory to use eLabFTW entirely through SSL.
 There are numerous documentation around the web to [enable SSL with Apache](https://httpd.apache.org/docs/current/ssl/ssl_howto.html). Here is a quick howto for Debian/Ubuntu/Raspbian users :
