@@ -8,11 +8,18 @@ If you don't know what to do, register a new account on [Mandrill](http://www.ma
 The Sysadmin panel (`elabftw/sysconfig.php`) allows you to add another team to your install.
 
 # Setting up timestamping
-Since version 0.10.2 it is possible to timestamp an experiment with an [Universign](https://www.universign.eu/en/timestamp/) account. This timestamp of an experiment is «_certified RGS (French General Security Specifications) and compliant with European standard ETSI TS 102 023. These certifications imply that any document timestamped by our service constitutes strong legal proof_» (taken from Universign website).
+eLabFTW provides an easy way to do [Trusted Timestamping](https://en.wikipedia.org/wiki/Trusted_timestamping) for your experiments, so you can have strong legal value for your lab notebook.
 
-Go to the Sysadmin panel (`elabftw/sysconfig.php`) and add a login (email address) and a password.
+For this you need to use a Time Stamping Authority (TSA) which provides an RFC 3161 way of timestamping documents. We recommend Universign.eu, as they are the most serious and recognized TSA out there, but feel free to use the one you prefer.
 
-You will then be able to timestamp experiments.
+## Ok, so how do I setup timestamping ?
+
+1. Create an account on the TSA website
+2. Go to the sysadmin or admin page of elabftw (sysadmin if you want to use one account for all the teams, or admin panel if you want to set it up just for your team)
+3. The URL is : https://ws.universign.eu/tsa
+4. The chain of certificate is : vendor/universign-tsa-root.pem (eLabFTW already provides the universign certificate in the right format for ease of use)
+5. Login and passwords are the ones you provided on step 1.
+
 
 # Using other languages
 eLabFTW uses [gettext](https://en.wikipedia.org/wiki/Gettext) to translate text. This means that you need to have the associated locales on the server.
