@@ -14,7 +14,7 @@ For this you need to use a Time Stamping Authority (TSA) which provides an RFC 3
 
 ## Ok, so how do I setup timestamping ?
 
-1. Create an account on the TSA website
+1. Create an account on the TSA website (for Universign it's [this page](https://www.universign.eu/en/signup/))
 2. Go to the sysadmin or admin page of elabftw (sysadmin if you want to use one account for all the teams, or admin panel if you want to set it up just for your team)
 3. The URL is : https://ws.universign.eu/tsa
 4. The chain of certificate is : vendor/universign-tsa-root.pem (eLabFTW already provides the universign certificate in the right format for ease of use)
