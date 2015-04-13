@@ -46,6 +46,10 @@ By default the amount of memory a script (page loading) can take is quite low co
 Edit the file `/etc/php/php.ini` or any file called php.ini somewhere on your filesystem. Try `sudo updatedb;locate php.ini`. For XAMPP install, it is in the config folder of XAMPP.
 Now that you have located the file and opened it in a text editor, search for `memory_limit` and increase it to what you wish. [Official documentation on memory_limit](http://php.net/manual/en/ini.core.php#ini.memory-limit).
 
+# Making sure that the `uploads` folder cannot be accessed
+
+Just visit `/uploads/` (add this at the end of the URL) and see if you see the files there (or at least the two folders `tmp` and `export`. If you see a white page, all is good. If not,either configure Apache to AllowOverride All (so the .htaccess will work), or put an empty index.php file in the folder.
+
 # Updating
 To update, cd in the `elabftw` folder and do :
 ~~~ sh
