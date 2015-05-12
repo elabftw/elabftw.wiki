@@ -1,4 +1,4 @@
-**As of May 2015 I am no longer supporting local installations on the Windows operating system. Windows is a proprietary piece of shit of a software. It uses backslash for path separators whereas everyone else uses forward slash. It is just a PITA to make sure it works with Windows. And as I'm building free software, I have no interest or will to continue spending time on Windows. Anyway, elabftw is a server software, and a server runs free software, or it can burn, I don't care.**
+**As of May 2015 I am no longer supporting local installations on the Windows operating system. Windows is a proprietary piece of shit of a software. It is just a PITA to make sure elabftw works with Windows. And as I'm building free software, I have no interest or will to continue spending time on Windows. Anyway, elabftw is a server software, and a server runs free software, or it can burn, I don't care.**
 
 **That being said, I'm leaving the instructions here in case you are willing to put your hands under the hood to make elab run locally on windows.**
 
