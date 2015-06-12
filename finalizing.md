@@ -11,7 +11,7 @@ The Sysadmin panel (`elabftw/sysconfig.php`) allows you to add another team to y
 # Setting up timestamping
 eLabFTW provides an easy way to do [Trusted Timestamping](https://en.wikipedia.org/wiki/Trusted_timestamping) for your experiments, so you can have strong legal value for your lab notebook.
 
-For this you need to use a Time Stamping Authority (TSA) which provides an RFC 3161 way of timestamping documents. We recommend Universign.eu, as they are the most serious and recognized TSA out there, but feel free to use the one you prefer.
+For this you need to use a Time Stamping Authority (TSA) which provides an RFC 3161 way of timestamping documents. We recommend Universign.eu, as they are one of the most serious and recognized TSA out there, but feel free to use the one you prefer.
 
 ## Ok, so how do I setup timestamping ?
 
