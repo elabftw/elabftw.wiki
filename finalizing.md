@@ -1,8 +1,9 @@
 # Setting up email
-You need to provide a valid SMTP configuration for the app to be able to send emails. It is used for password reset and for telling an admin a new user needs validation.
+By default, eLabFTW will try to use the local MTA aka Sendmail. However, it is recommended to use an authenticated SMTP account to avoid the emails going to the spam folders of recipients. That is, unless your MTA is perfectly configured (with DKIM and SPF).
+
 Go to the Sysadmin panel (`elabftw/sysconfig.php`) and add the requested infos.
 
-If you don't know what to do, register a new account on [Mandrill](http://www.mandrill.com) or [Mailgun](http://www.mailgun.com). These services will give you all you need (for free). :)
+If you don't know what to do, register a new account on [Mandrill](http://www.mandrill.com) or [Mailgun](http://www.mailgun.com). These services will give you a free SMTP account. :)
 
 # Setting up the teams
 The Sysadmin panel (`elabftw/sysconfig.php`) allows you to add another team to your install.
