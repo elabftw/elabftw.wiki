@@ -20,6 +20,6 @@ The main website is here http://www.elabftw.net.
 
 * [Install eLabFTW in Docker](Install-eLabFTW-in-a-docker-container)
 
-If you have a question, a suggestion or if you found a bug, please open a ticket [here](https://github.com/elabftw/elabftw/issues/new) (requires a Github.com account).
+If you have a question, a suggestion or if you found a bug, please open a ticket [here](https://github.com/elabftw/elabftw/issues/new).
 
 ~Nico
