@@ -11,5 +11,6 @@ Once the new files are here, you need to update the database : visit `/update.ph
 
 ## If you installed it from a .zip or .tar.gz archive
 
-Get the [latest archive](https://github.com/elabftw/elabftw/releases/latest) and overwrite all the files.
-Once the new files are here, you need to update the database : visit `/update.php` in your browser, logged in as a sysadmin.
+1. Get the [latest archive](https://github.com/elabftw/elabftw/releases/latest)
+2. Unpack it on your server, overwriting all the files.
+3. Visit `/update.php` in your browser, logged in as a sysadmin.
