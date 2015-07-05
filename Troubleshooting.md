@@ -125,11 +125,8 @@ Edit the file php.ini and change the value of upload_max_filesize to something b
 It can also help to increase the varible max_input_vars : 
 
 `max_input_vars=9999`
+
 **Don't forget to remove the `;` at the beginning of the line !**
-
-## Problem with the config file
-
-You need to copy the file admin/config-example.php to admin/config.php and edit it.
 
 ## I can't export my (numerous) experiments in zip, I get an error 500.
 
@@ -141,9 +138,6 @@ Then restart your server :
 ## I don't see any thumbnails on the uploaded images
 That's because the gd extension of php isn't activated (deactivated by default on ArchLinux server)
 You need to uncomment ;extension=gd.so in /etc/php.ini and install the package php-gd.
-
-## I can't upload big files
-Use a recent browser, like Firefox or Chrome. 
 
 ## You need to install curl extension for php
 To install it under ubuntu/debian : sudo apt-get install php5-curl.
