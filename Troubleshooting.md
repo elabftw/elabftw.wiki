@@ -140,7 +140,11 @@ That's because the gd extension of php isn't activated (deactivated by default o
 You need to uncomment ;extension=gd.so in /etc/php.ini and install the package php-gd.
 
 ## You need to install curl extension for php
-To install it under ubuntu/debian : sudo apt-get install php5-curl.
+To install it under ubuntu/debian : 
+~~~
+sudo apt-get install php5-curl.
+~~~
+
 
 ## Couldn't connect to github to check for updates
 This probably means your proxy setting isn't good. Check in the admin panel for the proxy setting and complete it.
