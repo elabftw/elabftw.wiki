@@ -52,4 +52,4 @@ Now that you have located the file and opened it in a text editor, search for `m
 Just visit `/uploads/` (add this at the end of the URL) and see if you see the files there (or at least the two folders `tmp` and `export`. If you see a white page, all is good. If not,either configure Apache to AllowOverride All (so the .htaccess will work), or put an empty index.php file in the folder.
 
 # Updating
-See [this page](wiki/How-to-update)
+See [this page](How-to-update)
