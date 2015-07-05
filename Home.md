@@ -4,7 +4,7 @@ The main website is here http://www.elabftw.net.
 
 * [How to install eLabFTW](https://github.com/elabftw/elabftw#readme)
 
-* [How to update eLabFTW(How to update)
+* [How to update eLabFTW](How to update)
 
 * [Finalizing install](wiki/finalizing)
 
