@@ -6,7 +6,7 @@ The main website is here http://www.elabftw.net.
 
 * [How to update eLabFTW](How to update)
 
-* [Finalizing install](wiki/finalizing)
+* [Finalizing install](finalizing)
 
 * [Troubleshooting problems](wiki/Troubleshooting)
 
