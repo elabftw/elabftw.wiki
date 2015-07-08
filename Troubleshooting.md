@@ -19,9 +19,9 @@ You might need to use sudo to achieve these commands.
 
 Alternatively, you can add yourself the secret key (and IV in hexadecimal) into the file, see [the example](https://github.com/elabftw/elabftw/blob/master/doc/config.php-EXAMPLE).
 
-## Switch to HTTPS
+## Switch to HTTPS :: Generate self signed certificate
 For security reasons, it is now mandatory to use eLabFTW entirely through SSL.
-There are numerous documentation around the web to [enable SSL with Apache](https://httpd.apache.org/docs/current/ssl/ssl_howto.html). Here is a quick howto for Debian/Ubuntu/Raspbian users :
+There are numerous documentation around the web to [enable SSL with Apache](https://httpd.apache.org/docs/current/ssl/ssl_howto.html). Here is a quick howto for Debian/Ubuntu users :
 
 ~~~sh
 # Become root (you will avoid typing sudo each time)
@@ -31,15 +31,7 @@ $ sudo su -
 -> apt-get install openssl
 # go to the right directory
 -> cd /etc/ssl/certs
-# create a private key (you need to put a password on that)
--> openssl genrsa -des3 -out server.orig.key 2048
-# now we remove the password on that key (so you have to type the password you just entered the step before)
--> openssl rsa -in server.orig.key -out server.key
-# create the Certificate Signing Request
-# DO NOT set a password here
--> openssl req -new -key server.key -out server.csr
-# finally, the self signed certificate
--> openssl x509 -req -days 9999 -in server.csr -signkey server.key -out server.crt
+->  openssl req -x509 -nodes -sha512 -days 9999 -newkey rsa:2048 -keyout server.key -out server.crt
 # edit the ssl apache config file ($EDITOR can be nano, vim, emacs, etc…)
 -> $EDITOR /etc/apache2/sites-available/default-ssl
 # make sure SSLCertificateFile and SSLCertificateKeyFile point to the files you just created
