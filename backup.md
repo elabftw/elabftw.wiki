@@ -56,8 +56,8 @@ This will run the script everyday at 4 am.
 * Get a fresh elabftw folder, make the required directories, copy the config file
 
 ~~~
-git clone --depth 1 https://github.com/NicolasCARPi/elabftw
-mkdir -p elabftw/uploads/{tmp,export}
+git clone --depth 1 https://github.com/elabftw/elabftw
+mkdir -p elabftw/uploads/{tmp}
 chmod -R 777 elabftw/uploads
 cp -r /path/to/backup/uploads elabftw/
 cp /path/to/backup/config.php elabftw/
