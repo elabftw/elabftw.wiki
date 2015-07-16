@@ -64,7 +64,7 @@ Finally, eLabFTW works fully in HTTPS for added security.
 
 _**- Is eLabFTW still maintained ?**_
 
-As of today, (August 2014) I'm still actively working on it. Improvements are coming in a steady flow. There are good chances that I will continue to do so for a few years. In the unlikely event I'm not able to work on it anymore, anyone can continue the work, as the source code is available and well commented.
+As of today, (July 2015) I'm still actively working on it. Improvements are coming in a steady flow. There are good chances that I will continue to do so for a few years. In the unlikely event I'm not able to work on it anymore, anyone can continue the work, as the source code is available and well commented.
 
 _**- Will I be able to import my plasmids/antibodies/whatever in the database from a Excel file ?**_
 
@@ -72,7 +72,7 @@ Yes, in the admin panel, click on the Import CSV link and follow instructions :)
 
 _**-Can I try it before I install it ?**_
 
-Sure, there is a demo online here : [eLabFTW live DEMO](http://demo.elabftw.net)
+Sure, there is a demo online here : [eLabFTW live DEMO](https://demo.elabftw.net)
 Login with username : **demo** and password **demo**
 
 _**-But what about the others ELN out there ?**_
