@@ -42,6 +42,8 @@ Then do
 sudo locale-gen
 ~~~
 
+And reload the webserver.
+
 # Setting up backup
 See [the backup page](https://github.com/NicolasCARPi/elabftw/wiki/backup).
 
