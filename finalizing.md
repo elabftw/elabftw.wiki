@@ -34,7 +34,13 @@ To see what locale you have :
 locale -a
 ~~~
 
-To add a locale, edit the file `/etc/locale.gen` and uncomment (remove the #) the locales you want.
+To add a locale, edit the file `/etc/locale.gen` and uncomment (remove the #) the locales you want. If you don't find this page you can try directly the command : 
+
+~~~
+locale-gen fr_FR.UTF-8
+~~~
+
+Replace with the locale you want, of course.
 See [this page](https://github.com/NicolasCARPi/elabftw/wiki/Contributing#languages-100-translated) to see a list of languages supported by eLabFTW.
 Then do 
 
