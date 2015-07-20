@@ -34,7 +34,7 @@ To see what locale you have :
 locale -a
 ~~~
 
-To add a locale, edit the file `/etc/locale.gen` and uncomment (remove the #) the locales you want. If you don't find this page you can try directly the command : 
+To add a locale, edit the file `/etc/locale.gen` and uncomment (remove the #) the locales you want. If you don't find this file you can try directly the command : 
 
 ~~~
 locale-gen fr_FR.UTF-8
