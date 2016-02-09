@@ -1,1 +1,1 @@
-Have a question? [Open a GitHub issue](https://github.com/NicolasCARPi/elabftw/issues/new)!
+Have a question? [Open a GitHub issue](https://github.com/elabftw/elabftw/issues/new)!
